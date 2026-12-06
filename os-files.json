@@ -1,6 +1,6 @@
 {
- "generated_files": 120,
- "bytes": 30729724,
+ "generated_files": 126,
+ "bytes": 33362695,
  "files": [
   "app-academy.html",
   "app-archive-swallow.html",
@@ -51,9 +51,12 @@
   "app-pixel-app.html",
   "app-pixel-calendar.html",
   "app-pixel-code.html",
+  "app-pixel-contacts.html",
   "app-pixel-core.html",
   "app-pixel-diagnose.html",
+  "app-pixel-files.html",
   "app-pixel-fix-pro.html",
+  "app-pixel-gallery.html",
   "app-pixel-imprint.html",
   "app-pixel-link.html",
   "app-pixel-office.html",
@@ -67,6 +70,7 @@
   "app-pixel-wifi.html",
   "app-pixelfix-pro.html",
   "app-pixelith.html",
+  "app-pixelprotech-dictionary.html",
   "app-pixelview-pro.html",
   "app-recovery-navigator.html",
   "app-remote-assistant.html",
@@ -84,6 +88,7 @@
   "app-technician-os.html",
   "app-the-room.html",
   "app-typing-machine.html",
+  "app-ugubhela-simon.html",
   "app-wake-os.html",
   "app-warehouse-pro.html",
   "app-world-os.html",
@@ -121,6 +126,7 @@
   "pixel-fx.css",
   "pixel-fx.js",
   "pixel-guide.js",
-  "pixel-repos.js"
+  "pixel-repos.js",
+  "worker.js"
  ]
 }

@@ -3,7 +3,7 @@
    - Apps and their files are saved the first time they are opened (stale-while-revalidate).
    - The apps cache survives version bumps, so a new OS version does NOT re-download every app.
    - Settings > "Download all apps" sends PRECACHE with every file listed in os-files.json. */
-const VERSION = "0-10-0";
+const VERSION = "0-11-0";
 const SHELL_CACHE = "pixelprotech-os-shell-v" + VERSION;
 const APPS_CACHE = "pixelprotech-os-apps";
 const SHELL_FILES = [
