@@ -596,17 +596,21 @@ function collidePlayer(dt){
 function playerStep(dt,inp){
   const st=P.st;let c=Math.cos(P.ang),s=Math.sin(P.ang);
   let f=P.vx*c+P.vy*s,l=-P.vx*s+P.vy*c;
-  const road=nearestRoad(P.x,P.y);const onRoad=!!road&&road.margin<30;P.onRoad=onRoad;
-  const alive=P.fuel>0&&P.cond>0;const thr=alive?inp.thr:0;
-  const pm=.65+.35*Math.min(1,P.cond/50);const vmax=st.vmax*(onRoad?1:.6);
+  const road=nearestRoad(P.x,P.y);const onRoad=!!road&&road.margin<40;P.onRoad=onRoad;
+  /* smooth pedals and steering so a key tap is a gentle input, not a jump to full */
+  const ramp=(cur,tgt,up,down)=>{const r=(cur*tgt>=0&&Math.abs(tgt)>=Math.abs(cur))?up:down;const d=tgt-cur,m=r*dt;return Math.abs(d)<=m?tgt:cur+Math.sign(d)*m};
+  P.tin=ramp(P.tin||0,inp.thr,1.5,6);P.bin=ramp(P.bin||0,inp.brake,3,8);P.sin=ramp(P.sin||0,inp.steer,3.4,6);
+  const br=P.bin;
+  const alive=P.fuel>0&&P.cond>0;const thr=alive?P.tin:0;
+  const pm=.65+.35*Math.min(1,P.cond/50);const vmax=st.vmax*(onRoad?1:.75);
   let a=0;
   if(thr>0&&f>=-3)a+=st.power*pm*thr*Math.max(0,1-Math.pow(Math.max(f,0)/vmax,1.6));
   else if(thr>0)a+=st.brake*.8*thr;
   if(inp.brake>0){
-    if(f>6){a-=st.brake*inp.brake;P.revT=0}
-    else if(alive){P.revT+=dt;if(P.revT>.18)a-=st.power*.5*inp.brake*Math.max(0,1-Math.pow(Math.max(-f,0)/(vmax*.3),1.4))}
+    if(f>6){a-=st.brake*br;P.revT=0}
+    else if(alive){P.revT+=dt;if(P.revT>.18)a-=st.power*.5*br*Math.max(0,1-Math.pow(Math.max(-f,0)/(vmax*.3),1.4))}
   }else P.revT=0;
-  a-=f*.34+f*Math.abs(f)*.00018;if(!onRoad)a-=f*.9;
+  a-=f*.34+f*Math.abs(f)*.00018;if(!onRoad)a-=f*.45;
   const f0=f;f+=a*dt;
   if(inp.hb){const d=320*dt;f=Math.abs(f)<d?0:f-Math.sign(f)*d}
   if(inp.thr<=0&&inp.brake<=0&&Math.abs(f)<5)f*=Math.max(0,1-dt*4);
@@ -614,15 +618,15 @@ function playerStep(dt,inp){
   if(f0<0&&f>0&&thr<=0)f=0;
   P.vx=f*c-l*s;P.vy=f*s+l*c;
   const af=Math.abs(f),sg=f>=0?1:-1;
-  let wmax=st.steer*4*(af/(af+70))/(1+Math.pow(af/450,2));
-  let wT=inp.steer*wmax*sg;
+  let wmax=st.steer*4*.8*(af/(af+70))/(1+Math.pow(af/330,2));
+  let wT=P.sin*wmax*sg;
   if(inp.hb&&af>120)wT*=1.5;
   if(P.cond<35)wT+=(35-P.cond)/35*.1*(af/(af+200));
   P.w+=(wT-P.w)*Math.min(1,dt*(inp.hb?7:11));
   P.ang+=P.w*dt;
   c=Math.cos(P.ang);s=Math.sin(P.ang);
   f=P.vx*c+P.vy*s;l=-P.vx*s+P.vy*c;
-  const grip=(inp.hb&&af>40?1.1:st.grip)*(onRoad?1:.72);
+  const grip=(inp.hb&&af>40?1.1:st.grip)*(onRoad?1:.85);
   const l0=l;l*=Math.exp(-grip*dt);
   f-=Math.sign(f)*Math.min(Math.abs(f),Math.abs(l0-l)*.2);
   P.vx=f*c-l*s;P.vy=f*s+l*c;
@@ -857,7 +861,7 @@ function ring(x,y,r,col,t){g.save();g.strokeStyle=col;g.lineWidth=3;g.globalAlph
 function worldPin(x,y,r,col,txt,t,label,full){
   if(full){
     g.save();const gl=g.createRadialGradient(x,y,10,x,y,160);gl.addColorStop(0,col+'77');gl.addColorStop(1,col+'00');g.fillStyle=gl;g.beginPath();g.arc(x,y,160,0,TAU);g.fill();g.restore();
-    ring(x,y,95,col,t);
+    ring(x,y,PICK_R,col,t);
   }
   const pulse=1+Math.sin(t*4)*.08;
   g.save();g.translate(x,y);
@@ -1255,9 +1259,9 @@ const SFX=(function(){
 const $=id=>document.getElementById(id);
 const FUEL_PRICE=22,REPAIR_PER_PCT=9,COMMISSION=.2,KM=1800;
 const CARS={
-  sprint:{name:'Sprint 1.2',kind:'hatch',power:520,vmax:560,grip:7.5,brake:900,steer:.62,tank:28,kmpl:11000,dmg:1.15,comfort:0,price:0,lvl:0,color:'#2a9d6f',blurb:'Light and nimble. Cheap to run.'},
-  ridge:{name:'Ridge 1.6',kind:'sedan',power:610,vmax:620,grip:7.0,brake:950,steer:.56,tank:38,kmpl:10000,dmg:1,comfort:.3,price:6500,lvl:2,color:'#2f5fb8',blurb:'Quicker and more comfortable. Passengers rate it higher.'},
-  kopje:{name:'Kopje 2.0',kind:'suv',power:700,vmax:660,grip:6.4,brake:900,steer:.5,tank:55,kmpl:8000,dmg:.7,comfort:.5,price:14000,lvl:3,color:'#3a3f46',blurb:'Heavy and sturdy with a big tank. Takes knocks well.'}
+  sprint:{name:'Sprint 1.2',kind:'hatch',power:360,vmax:360,grip:8.2,brake:620,steer:.62,tank:28,kmpl:11000,dmg:1.15,comfort:0,price:0,lvl:0,color:'#2a9d6f',blurb:'Light and nimble. Cheap to run.'},
+  ridge:{name:'Ridge 1.6',kind:'sedan',power:400,vmax:390,grip:7.8,brake:640,steer:.56,tank:38,kmpl:10000,dmg:1,comfort:.3,price:6500,lvl:2,color:'#2f5fb8',blurb:'Quicker and more comfortable. Passengers rate it higher.'},
+  kopje:{name:'Kopje 2.0',kind:'suv',power:440,vmax:410,grip:7.2,brake:620,steer:.5,tank:55,kmpl:8000,dmg:.7,comfort:.5,price:14000,lvl:3,color:'#3a3f46',blurb:'Heavy and sturdy with a big tank. Takes knocks well.'}
 };
 const UPS=[
   {k:'engine',name:'Engine tune',desc:'More power and a higher top speed.',max:3,price:[900,1500,2400]},
@@ -1300,11 +1304,13 @@ function toast(msg,ms){const t=$('toast');t.textContent=msg;t.classList.add('on'
 function setPrompt(html){const p=$('prompt');if(html){if(p.dataset.h!==html){p.innerHTML=html;p.dataset.h=html}p.classList.remove('hidden')}else{p.classList.add('hidden');p.dataset.h=''}}
 
 /* ===== Spots and offers ===== */
+const PICK_R=64,STOP_V=30; /* stop zone radius around the customer (world units) and max speed to pick up (~6 km/h) */
 function makeSpot(nodeId){
   const n=nodes[nodeId];const ids=n.adj.filter(i=>edges[i].type!=='hwy');const e=edges[pick(ids.length?ids:n.adj)];
   const out=e.a===nodeId;const dx=out?e.dx:-e.dx,dy=out?e.dy:-e.dy;const s=Math.min(n.clear+170,e.len*.45);
   const x=n.x+dx*s,y=n.y+dy*s;const side=rnd()<.5?1:-1;const nx=-dy*side,ny=dx*side;
-  return{node:nodeId,x,y,px:x+nx*(e.w/2+12),py:y+ny*(e.w/2+12),district:districtAt(x,y).d,edge:e.id};
+  const kx=x+nx*(e.w/2+12),ky=y+ny*(e.w/2+12); /* x,y,px,py = where the customer really stands (kerb); rx,ry = road point */
+  return{node:nodeId,x:kx,y:ky,px:kx,py:ky,rx:x,ry:y,district:districtAt(x,y).d,edge:e.id};
 }
 let offerId=1,nextOfferT=1.5,routeT=0,lastNode=0;
 function spawnOffer(){
@@ -1320,7 +1326,7 @@ function spawnOffer(){
   const km=tripDist/KM;const night=G.night>.6;
   const surge=G.rush?+(1.2+rnd()*.35).toFixed(1):night?1.1:1;
   const fare=Math.round((25+km*14)*surge/5)*5;
-  const est=tripDist/330;
+  const est=tripDist/240;
   G.offers.push({id:offerId++,pickup,drop,tripDist,pdist,fare,surge,est,deadline:est*1.6+24,life:28,max:28,name:pick(NAMES)});
 }
 function tickOffers(dt){
@@ -1351,7 +1357,7 @@ function renderBoard(force){
 function acceptOffer(i){
   if(G.trip||G.modal)return;const o=G.offers[i];if(!o)return;
   const pn=nearestNode(P.x,P.y);const pdm=dijkstra(pn);
-  G.trip={stage:'pickup',pickup:o.pickup,drop:o.drop,fare:o.fare,surge:o.surge,est:o.est,deadline:o.deadline,tripDist:o.tripDist,name:o.name,patience:Math.max(40,pdm.dist[o.pickup.node]/280+30),patienceMax:0,clock:0,collisions:0,hard:0,fuel0:P.fuelUsed,hardCool:0,prevSp:0};
+  G.trip={stage:'pickup',pickup:o.pickup,drop:o.drop,fare:o.fare,surge:o.surge,est:o.est,deadline:o.deadline,tripDist:o.tripDist,name:o.name,patience:Math.max(40,pdm.dist[o.pickup.node]/200+30),patienceMax:0,clock:0,collisions:0,hard:0,fuel0:P.fuelUsed,hardCool:0,prevSp:0};
   G.trip.patienceMax=G.trip.patience;G.offers=[];G.offerHover=null;routeT=0;
   SFX.chime('accept');toast(`Request accepted. Pick up ${o.name} in ${o.pickup.district.name}`);renderBoard(true);
 }
@@ -1499,8 +1505,8 @@ function interact(){
   const T=G.trip;
   if(T){
     const sp=T.stage==='pickup'?T.pickup:T.drop;
-    if(Math.hypot(P.x-sp.x,P.y-sp.y)<95){
-      if(Math.abs(P.speed)>=45){toast('Slow down to stop here');return}
+    if(Math.hypot(P.x-sp.x,P.y-sp.y)<PICK_R){
+      if(Math.abs(P.speed)>=STOP_V){toast('Slow down and stop beside the customer');return}
       if(T.stage==='pickup'){T.stage='drop';T.clock=0;routeT=0;G.route=null;SFX.chime('pickup');toast(`${T.name} is on board. Take them to ${T.drop.district.name}`)}
       else completeTrip();
       return;
@@ -1585,7 +1591,7 @@ function step(dt){
       T.clock+=dt;
       if(T.clock>T.deadline&&!T.late){T.late=true;toast('Running late. Rating will drop',2600);SFX.chime('warn')}
       T.hardCool-=dt;const a=(T.prevSp-Math.abs(P.speed))/dt;
-      if(T.hardCool<=0&&((T.prevSp>150&&a>720)||(inp.hb&&Math.abs(P.speed)>190))){T.hard++;T.hardCool=1.4}
+      if(T.hardCool<=0&&((T.prevSp>130&&a>480)||(inp.hb&&Math.abs(P.speed)>150))){T.hard++;T.hardCool=1.4}
       T.prevSp=Math.abs(P.speed);
     }
   }
@@ -1624,7 +1630,8 @@ function updateHud(){
     const s=nearService();
     if(P.cond<=0)pr='Car will not start. Press <kbd>T</kbd> for a tow (R350)';
     else if(P.fuel<=.05&&Math.abs(P.speed)<12)pr='Out of fuel. Press <kbd>T</kbd> for roadside delivery (R150)';
-    else if(T&&Math.hypot(P.x-(T.stage==='pickup'?T.pickup:T.drop).x,P.y-(T.stage==='pickup'?T.pickup:T.drop).y)<95)pr=Math.abs(P.speed)<45?`Press <kbd>E</kbd> to ${T.stage==='pickup'?'pick up '+T.name:'drop off '+T.name}`:'Slow down to stop here';
+    else if(T&&Math.hypot(P.x-(T.stage==='pickup'?T.pickup:T.drop).x,P.y-(T.stage==='pickup'?T.pickup:T.drop).y)<PICK_R)pr=Math.abs(P.speed)<STOP_V?`Press <kbd>E</kbd> to ${T.stage==='pickup'?'pick up '+T.name:'drop off '+T.name}`:'Slow down and stop beside the customer';
+    else if(T&&Math.hypot(P.x-(T.stage==='pickup'?T.pickup:T.drop).x,P.y-(T.stage==='pickup'?T.pickup:T.drop).y)<200)pr=`Pull over beside ${T.stage==='pickup'?T.name:'the drop-off'} · ${Math.round(Math.hypot(P.x-(T.stage==='pickup'?T.pickup:T.drop).x,P.y-(T.stage==='pickup'?T.pickup:T.drop).y)/KM*1000)} m`;
     else if(s&&G.service)pr=(s.type==='fuel'?'Refuelling':'Repairing')+'… press <kbd>E</kbd> to stop';
     else if(s)pr=Math.abs(P.speed)<45?(s.type==='fuel'?`Press <kbd>E</kbd> to refuel · ${s.name} · ${fmtR(FUEL_PRICE)}/L`:`Press <kbd>E</kbd> to repair · ${s.name} · ${fmtR(REPAIR_PER_PCT)} per %`):'Slow down to stop here';
   }
