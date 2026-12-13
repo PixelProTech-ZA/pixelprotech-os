@@ -1,0 +1,1176 @@
+<!doctype html>
+<html lang="en">
+<head><script>(function(){
+var F={"manifest.webmanifest":["application/manifest+json","ewogICJuYW1lIjogIkZyZXF1ZW5jeSBPYXNpcyDigJQgUmV2ZXJiIE1hc3RlcmNsYXNzIiwKICAic2hvcnRfbmFtZSI6ICJGTyBSZXZlcmIiLAogICJkZXNjcmlwdGlvbiI6ICJFdmVyeSByZXZlcmIgdHlwZSwgZXZlcnkgcGFyYW1ldGVyLCB3aGVuIHRvIHVzZSBpdCDigJQgd2l0aCBhIGxpdmUgYXVkaW8gcGxheWdyb3VuZC4iLAogICJpZCI6ICIuLyIsCiAgInN0YXJ0X3VybCI6ICIuLyMvbGVhcm4iLAogICJzY29wZSI6ICIuLyIsCiAgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsCiAgImRpc3BsYXlfb3ZlcnJpZGUiOiBbInN0YW5kYWxvbmUiLCAibWluaW1hbC11aSJdLAogICJvcmllbnRhdGlvbiI6ICJwb3J0cmFpdCIsCiAgImxhbmciOiAiZW4iLAogICJiYWNrZ3JvdW5kX2NvbG9yIjogIiMwNDEwMGUiLAogICJ0aGVtZV9jb2xvciI6ICIjMDQxMDBlIiwKICAiY2F0ZWdvcmllcyI6IFsiZWR1Y2F0aW9uIiwgIm11c2ljIl0sCiAgImljb25zIjogWwogICAgeyAic3JjIjogImljb24tMTkyLnBuZyIsICJzaXplcyI6ICIxOTJ4MTkyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55IiB9LAogICAgeyAic3JjIjogImljb24tNTEyLnBuZyIsICJzaXplcyI6ICI1MTJ4NTEyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55IiB9LAogICAgeyAic3JjIjogImljb24tbWFza2FibGUtNTEyLnBuZyIsICJzaXplcyI6ICI1MTJ4NTEyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAibWFza2FibGUiIH0KICBdLAogICJzaG9ydGN1dHMiOiBbCiAgICB7ICJuYW1lIjogIlBsYXlncm91bmQiLCAic2hvcnRfbmFtZSI6ICJQbGF5Z3JvdW5kIiwgInVybCI6ICIuLyMvcGxheSIsICJpY29ucyI6IFt7ICJzcmMiOiAiaWNvbi0xOTIucG5nIiwgInNpemVzIjogIjE5MngxOTIiIH1dIH0sCiAgICB7ICJuYW1lIjogIkNoZWF0IFNoZWV0IiwgInNob3J0X25hbWUiOiAiQ2hlYXQiLCAidXJsIjogIi4vIy9jaGVhdCIsICJpY29ucyI6IFt7ICJzcmMiOiAiaWNvbi0xOTIucG5nIiwgInNpemVzIjogIjE5MngxOTIiIH1dIH0sCiAgICB7ICJuYW1lIjogIlF1aXoiLCAic2hvcnRfbmFtZSI6ICJRdWl6IiwgInVybCI6ICIuLyMvcXVpeiIsICJpY29ucyI6IFt7ICJzcmMiOiAiaWNvbi0xOTIucG5nIiwgInNpemVzIjogIjE5MngxOTIiIH1dIH0KICBdCn0K"]};
+function key(u){try{u=String((u&&u.url)||u);}catch(e){return null}
+ u=u.split('#')[0].split('?')[0];
+ if(/^(https?:|\/\/|blob:|data:)/.test(u)){try{var o=new URL(u,location.href);if(o.origin!==location.origin)return null;u=o.pathname}catch(e){return null}}
+ u=u.replace(/^(\.\/)+/,'').replace(/^\//,'');var b=u.split('/').pop();return F.hasOwnProperty(b)?b:null}
+function bytes(b){var s=atob(b),a=new Uint8Array(s.length);for(var i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a}
+var of=window.fetch;
+if(of){window.fetch=function(i,o){var k=key(i);if(k){var d=F[k];return Promise.resolve(new Response(bytes(d[1]),{status:200,headers:{'Content-Type':d[0]}}))}return of.apply(this,arguments)}}
+var cache={};
+window.__capsuleBlobURL=function(n){var k=key(n);if(!k)return n;if(!cache[k]){var d=F[k];cache[k]=URL.createObjectURL(new Blob([bytes(d[1])],{type:d[0]}))}return cache[k]};
+try{if(navigator.serviceWorker){navigator.serviceWorker.register=function(){return Promise.resolve({scope:'./',installing:null,waiting:null,active:null,update:function(){return Promise.resolve()},unregister:function(){return Promise.resolve(true)},addEventListener:function(){}})}}}catch(e){}
+})();</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#04100e" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="description" content="Frequency Oasis — Reverb Masterclass. Every reverb type, every parameter, with a live audio playground." />
+  <title>Frequency Oasis — Reverb Masterclass</title>
+  <link rel="icon" href="data:image/png;base64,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" type="image/png" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="FO Reverb" />
+  <style>/* Frequency Oasis — neon lagoon. Dark-first, glass cards, Android-style bottom nav. */
+@property --ang { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+:root {
+  --bg: #04100e; --ink: #e2f5ee; --muted: #8fb5a6; --line: rgba(120, 255, 220, .14);
+  --acc: #3fd4ae; --acc2: #7cf0ff; --sand: #f3d9a4; --hot: #ff8fb8;
+  --glass: rgba(9, 30, 26, .58); --r: 22px;
+  --font: Roboto, "Segoe UI", system-ui, sans-serif; --display: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --top: env(safe-area-inset-top, 0px); --bot: env(safe-area-inset-bottom, 0px);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html { background: var(--bg); }
+body { margin: 0; color: var(--ink); font: 16px/1.55 var(--font); overscroll-behavior-y: contain; touch-action: manipulation; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p { margin: 0; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; }
+:focus-visible { outline: 2px solid var(--acc2); outline-offset: 2px; }
+#bg { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; image-rendering: auto; }
+.muted { color: var(--muted); }
+
+/* top app bar */
+.bar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: .7rem; padding: calc(.6rem + var(--top)) 1rem .6rem; background: linear-gradient(var(--bg) 40%, transparent); }
+.brand { display: flex; align-items: center; gap: .6rem; margin-right: auto; font-family: var(--display); font-weight: 650; font-size: 1.15rem; }
+.brand img { width: 32px; height: 32px; border-radius: 10px; box-shadow: 0 0 18px -2px var(--acc); }
+#install { padding: .5rem 1rem; border-radius: 99px; background: linear-gradient(120deg, var(--acc), var(--acc2)); color: #032019; font-weight: 700; font-size: .9rem; box-shadow: 0 0 22px -4px var(--acc); animation: pop 2.4s ease-in-out infinite; }
+#install[hidden] { display: none; }
+
+main { max-width: 760px; margin: 0 auto; padding: .5rem 1rem calc(7.5rem + var(--bot)); }
+.stack, .cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+.stack > *, .cards > * { min-width: 0; }
+html, body { max-width: 100%; overflow-x: clip; }
+@media (min-width: 700px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.hero { margin: .6rem 0 1.4rem; animation: rise .5s both; }
+.eyebrow { color: var(--acc); font-size: .75rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+h1 { font-family: var(--display); font-size: clamp(2.1rem, 9vw, 3.4rem); line-height: 1.02; letter-spacing: -.02em; margin: .3rem 0 .5rem;
+  background: linear-gradient(100deg, var(--acc2), var(--acc), var(--sand), var(--hot), var(--acc2)); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: flow 9s linear infinite; }
+.tagline { color: var(--muted); max-width: 34rem; }
+h2 { font-family: var(--display); font-size: 1.55rem; line-height: 1.15; }
+h3 { font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--acc); margin: 1.1rem 0 .5rem; }
+
+/* glass card with a rotating neon edge */
+.card { position: relative; background: var(--glass); backdrop-filter: blur(14px) saturate(1.3); -webkit-backdrop-filter: blur(14px) saturate(1.3); border-radius: var(--r); padding: 1.15rem; animation: rise .5s both; }
+.card::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: conic-gradient(from var(--ang), transparent 0 55%, var(--acc2), var(--acc), transparent 90%); animation: spin 7s linear infinite;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; opacity: .8; }
+.card > h3:first-child { margin-top: 0; }
+
+/* buttons + chips */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 1.2rem; border-radius: 99px; font-weight: 700; color: #032019; background: linear-gradient(120deg, var(--acc), var(--acc2)); transition: transform .12s, filter .12s; }
+.btn.ghost { background: rgba(255, 255, 255, .06); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
+.btn:active, .chip:active, .opt:active { transform: scale(.96); }
+.btn:disabled { opacity: .35; pointer-events: none; }
+.navrow { display: flex; gap: .6rem; justify-content: space-between; margin-top: 1.4rem; flex-wrap: wrap; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.scroll { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -1rem; padding: .2rem 1rem; scroll-snap-type: x proximity; }
+.card .scroll { margin: 0 -1.15rem; padding: .2rem 1.15rem; }
+.scroll::-webkit-scrollbar { display: none; }
+.chip { flex: none; min-height: 40px; padding: 0 1rem; display: inline-flex; align-items: center; border-radius: 99px; background: rgba(255, 255, 255, .06); box-shadow: inset 0 0 0 1px var(--line); font-weight: 600; font-size: .92rem; white-space: nowrap; scroll-snap-align: center; transition: .15s; }
+.chip.on { background: linear-gradient(120deg, var(--acc), var(--acc2)); color: #032019; box-shadow: 0 0 20px -4px var(--acc); }
+.chip.done:not(.on)::after { content: " ✓"; color: var(--acc); margin-left: .3rem; }
+
+/* progress */
+.progress { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.ring { position: relative; width: 64px; height: 64px; flex: none; }
+.ring svg { width: 100%; height: 100%; transform: rotate(-90deg); fill: none; stroke-width: 3.5; stroke-linecap: round; }
+.ring circle { stroke: var(--line); } .ring .f { stroke: var(--acc); filter: drop-shadow(0 0 4px var(--acc)); transition: stroke-dasharray .6s; }
+.ring b { position: absolute; inset: 0; display: grid; place-items: center; font-size: .85rem; }
+.win { flex-basis: 100%; color: var(--sand); font-weight: 600; }
+
+/* lesson */
+.lesson p { margin-top: .8rem; } .lesson h2 { margin-top: .3rem; }
+.essence { color: var(--sand); font-family: var(--display); font-size: 1.15rem; font-style: italic; }
+.keys { padding-left: 1.2rem; margin: 0; } .keys li { margin: .4rem 0; }
+.callout { margin-top: 1rem; padding: .9rem 1rem; border-radius: 16px; background: rgba(63, 212, 174, .09); border-left: 3px solid var(--acc); }
+.callout.try { background: rgba(243, 217, 164, .09); border-color: var(--sand); }
+.callout strong { color: var(--acc2); } .callout.try strong { color: var(--sand); } .callout p { margin-top: .3rem !important; }
+.check { margin-top: 1.2rem; display: grid; gap: .55rem; } .q { font-weight: 600; }
+.opt { min-height: 48px; padding: .7rem 1rem; border-radius: 16px; background: rgba(255, 255, 255, .05); box-shadow: inset 0 0 0 1px var(--line); transition: .15s; }
+.opt.right { background: rgba(63, 212, 174, .2); box-shadow: inset 0 0 0 2px var(--acc); }
+.opt.wrong { background: rgba(255, 120, 150, .16); box-shadow: inset 0 0 0 2px var(--hot); }
+.opt.dim { opacity: .45; pointer-events: none; }
+.why { font-size: .93rem; padding: .2rem .2rem 0; } .why.ok { color: var(--acc); } .why.bad { color: var(--hot); }
+.score { display: grid; gap: .6rem; justify-items: start; } .score strong { font-size: 1.6rem; font-family: var(--display); }
+.tablewrap { overflow-x: auto; margin-top: 1rem; } table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+th, td { text-align: left; padding: .5rem .6rem .5rem 0; border-bottom: 1px solid var(--line); vertical-align: top; } th { color: var(--muted); font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; }
+dl { margin: 0; } dl > div { display: flex; flex-wrap: wrap; gap: .1rem .8rem; padding: .5rem 0; border-bottom: 1px solid var(--line); } dl > div:last-child { border: 0; }
+dt { font-weight: 700; min-width: 7rem; color: var(--acc2); } dd { margin: 0; flex: 1 1 12rem; }
+
+/* playground */
+.scopecard { padding: 0; overflow: hidden; }
+.scope { display: block; width: 100%; height: clamp(280px, 46vh, 420px); touch-action: none; cursor: pointer; }
+.scopebar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .8rem 1.15rem .3rem; }
+.readout { display: flex; flex-wrap: wrap; gap: .3rem .5rem; font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.readout span { padding: .15rem .6rem; border-radius: 99px; background: rgba(255, 255, 255, .06); } .readout span:first-child { color: var(--acc2); font-weight: 700; }
+.hint { padding: 0 1.15rem 1rem; font-size: .78rem; color: var(--muted); }
+.fab { flex: none; width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; font-size: 1.5rem; color: #032019; background: linear-gradient(135deg, var(--acc), var(--acc2)); box-shadow: 0 0 30px -4px var(--acc); transition: transform .15s; }
+.fab:active { transform: scale(.92); } .fab.on { background: linear-gradient(135deg, var(--hot), var(--sand)); box-shadow: 0 0 34px -4px var(--hot); animation: pop 1.1s ease-in-out infinite; }
+.desc { margin: .5rem 0 .2rem; font-size: .9rem; }
+.sliders { display: grid; gap: .3rem; margin-top: 1rem; }
+.slider { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .1rem .8rem; padding: .35rem 0; font-size: .9rem; }
+.slider span { color: var(--muted); } .slider output { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--acc2); }
+.slider span { grid-area: 1 / 1; } .slider output { grid-area: 1 / 2; } .slider input { grid-area: 2 / 1 / 3 / 3; }
+input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 6px; border-radius: 9px; margin: .7rem 0; background: linear-gradient(90deg, var(--acc), var(--acc2) var(--p), rgba(255, 255, 255, .13) var(--p)); }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; border-radius: 50%; background: #fff; border: 3px solid var(--acc); box-shadow: 0 0 16px var(--acc); }
+input[type=range]::-moz-range-thumb { width: 24px; height: 24px; border-radius: 50%; background: #fff; border: 3px solid var(--acc); }
+
+/* bottom nav */
+#nav { position: fixed; left: 50%; bottom: calc(.7rem + var(--bot)); translate: -50% 0; z-index: 6; display: flex; gap: .1rem; width: min(30rem, calc(100% - 1.2rem)); padding: .35rem; border-radius: 28px; background: rgba(8, 26, 23, .82); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); box-shadow: 0 10px 40px -8px #000, inset 0 0 0 1px var(--line); }
+#nav a { flex: 1; display: grid; justify-items: center; gap: .1rem; padding: .25rem 0 .35rem; color: var(--muted); text-decoration: none; font-size: .7rem; font-weight: 600; }
+#nav .pill { display: grid; place-items: center; width: 60px; height: 32px; border-radius: 16px; transition: background .2s, transform .2s; }
+#nav svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+#nav a[aria-current] { color: var(--ink); } #nav a[aria-current] .pill { background: linear-gradient(120deg, rgba(63, 212, 174, .45), rgba(124, 240, 255, .35)); box-shadow: 0 0 18px -4px var(--acc); transform: scale(1.06); }
+#nav a:active .pill { transform: scale(.9); }
+
+.toast { position: fixed; left: 50%; bottom: calc(6.5rem + var(--bot)); translate: -50% 0; z-index: 20; padding: .7rem 1.2rem; border-radius: 99px; background: var(--ink); color: var(--bg); font-weight: 700; box-shadow: 0 8px 30px #000a; animation: rise .25s both; }
+
+/* splash */
+#splash { position: fixed; inset: 0; z-index: 60; display: grid; place-content: center; justify-items: center; gap: 14px; background: radial-gradient(120% 90% at 50% 0, #10392f, #04100e 60%); transition: opacity .4s; }
+#splash.gone { opacity: 0; pointer-events: none; } #splash img { width: 112px; border-radius: 26px; box-shadow: 0 0 60px -8px var(--acc); animation: pop 1.6s ease-in-out infinite; }
+#splash b { font-family: var(--display); font-size: 1.4rem; }
+
+@keyframes spin { to { --ang: 360deg; } }
+@keyframes flow { to { background-position: 300% 0; } }
+@keyframes rise { from { opacity: 0; translate: 0 14px; } }
+@keyframes pop { 50% { transform: scale(1.06); } }
+@media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } }
+@media (display-mode: standalone) { body { user-select: none; -webkit-user-select: none; } .lesson, .card p { user-select: text; -webkit-user-select: text; } }
+</style>
+  
+</head>
+<body>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div id="splash" role="status" aria-label="Loading"><img src="data:image/png;base64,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" alt="" /><b>Frequency Oasis</b></div>
+  <header class="bar">
+    <a class="brand" href="#/learn" style="color:inherit;text-decoration:none"><img src="data:image/png;base64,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" alt="" />Frequency Oasis</a>
+    <button id="install" hidden>Install</button>
+  </header>
+  <main id="view"></main>
+  <nav id="nav" aria-label="Screens"></nav>
+  <noscript>This app needs JavaScript.</noscript>
+<script>(() => {
+  // ../../tmp/osbuild/prep2/reverb-masterclass/content.js
+  var LESSONS = [
+    {
+      id: "what",
+      level: "Foundation",
+      title: "1. What reverb actually is",
+      mins: 8,
+      essence: "Reverb is not an effect you add. It is a room you record.",
+      body: [
+        "Play a clap in a closet and in a cathedral. The clap is identical \u2014 what changes is the thousands of reflections that follow it, arriving later and quieter each time. That reflection tail is reverb. Every reverb plug-in is trying to answer one question: what room is this sound in?",
+        "That framing matters because it reverses how most beginners work. They scroll presets. Professionals instead decide three things first: how big is the space, how far away is the source, and how lively are the walls. Every parameter on every reverb is just a way of adjusting those three things.",
+        "One hard rule follows from the physics: in small spaces, reflections arrive within roughly 50 milliseconds. Your ear fuses them into the direct sound and hears 'presence and size'. In large spaces, reflections arrive later and sparser, and you hear a distinct tail. If your reverb sounds like a separate echo rather than a space, something in that relationship is wrong."
+      ],
+      keyPoints: [
+        "Reverb = the reflection tail of a space, not a sound added on top.",
+        "Decide size, distance, and liveliness before touching any knob.",
+        "Early reflections (<~50 ms) fuse with the dry sound and create size. Late reflections create the tail you hear as space.",
+        "If you hear echo instead of space, the space is too big, too long, or too wet for the source."
+      ],
+      callout: { kind: "rule", title: "The one-sentence test", text: "Solo the track and ask: 'What room is this in, and how far is the singer standing from me?' If you cannot answer both, you do not have a reverb choice yet \u2014 you have a preset." },
+      tryIt: "Clap once in three different rooms (bathroom, bedroom, stairwell). Notice the bathroom is bright and short, the stairwell longer and darker. You already know reverb. The course just gives you the vocabulary.",
+      check: { q: "A vocal sounds like it is being sung inside a giant cave, but the song is an intimate acoustic ballad. What is the most likely problem?", options: ["Decay is too long for the room the song implies", "Pre-delay is too short", "Mix is too dry", "The reverb type is algorithmic"], answer: 0, why: "Decay sets perceived room size. A long tail on an intimate song puts the singer in a cave. Shorten decay first; then adjust level." }
+    },
+    {
+      id: "types",
+      level: "Foundation",
+      title: "2. Every reverb type, and when each earns its place",
+      mins: 14,
+      essence: "Seven families. They differ in reflection density, tonal character, and how the tail blooms.",
+      body: [
+        "Room: short decay (roughly 0.3\u20131.2 s), sparse early reflections, often a slightly boxy colour. Use it to place a dry studio recording into a believable small space \u2014 drum overheads, acoustic guitar, dialogue. It is the least noticeable and often the most professional choice.",
+        "Hall: smooth, dense, long (2\u20134 s), with a slow bloom. Built for orchestras, choirs, big pop ballads and cinematic strings. The tail should feel like it wraps the source. Failure mode: everything melts into soup, especially with fast, busy material.",
+        "Cathedral / Church: hall taken to the extreme \u2014 4\u20138 s, very diffuse, enormous bloom. Choir, organ, ambient pads, film scores. Almost never for a lead vocal in a modern pop mix; it eats transients and intelligibility.",
+        "Plate: a thin metal sheet excited by a transducer. Bright, smooth, dense, with a fast onset and a shimmering top end; no real 'room'. The classic vocal glue of the 60s\u201380s and still the default choice for pop leading vocals because it adds sheen without moving the singer backwards as much as a hall does.",
+        "Spring: coils in a guitar amp. Metallic, twangy, splashy, with a characteristic 'boing' modulation. Instant surf-rock / Americana / dub character on guitar. On vocals it reads as a novelty within about four bars \u2014 use deliberately.",
+        "Chamber: a real small reflective room with hard walls (famously, Capitol Studios). Brighter and more coloured than a room, decay roughly 1\u20132.5 s. A character space for vocals and drums when a room is too neutral and a hall is too much.",
+        "Ambience: very short (0.15\u20130.5 s), mostly early reflections, minimal tail. Not really 'heard' as reverb \u2014 it removes the dead, close-up studio feel and puts a source at a believable distance. This is the most underused type by beginners."
+      ],
+      keyPoints: [
+        "Room \u2014 believable small space. Drums, acoustic sources, dialogue.",
+        "Hall \u2014 smooth long bloom. Orchestra, choir, ballads, pads.",
+        "Cathedral \u2014 extreme length and diffusion. Choir, organ, ambient. Rarely a pop lead vocal.",
+        "Plate \u2014 bright, smooth sheen, no room. Pop vocal glue.",
+        "Spring \u2014 metallic splash. Guitar character, surf, dub. Novelty on vocals.",
+        "Chamber \u2014 bright character room. Vocals/drums when neutral room is too plain.",
+        "Ambience \u2014 short, mostly early reflections. Distance without an audible tail."
+      ],
+      callout: { kind: "rule", title: "Type follows job, not genre", text: "'Ballads use hall' is a starting bias, not a rule. The rule: pick the space whose size and character match the emotion and the arrangement density. Sparse song + big emotion = long reverb is affordable. Busy song = short, or your mix turns to fog." },
+      tryIt: "Open the Playground tab. Play the melody dry, then cycle Room \u2192 Hall \u2192 Plate \u2192 Spring at the same wet level. Listen for what changes besides length: brightness, bloom speed, and whether the source moves backwards.",
+      check: { q: "A lead vocal needs gloss and sheen but must stay upfront and intimate. Best first choice?", options: ["Cathedral", "Plate with moderate decay", "Spring at 40% wet", "Hall with a 6 s decay"], answer: 1, why: "Plate adds brightness and density with a fast onset and relatively little sense of distance. Cathedral and long hall push the singer backwards; spring is a character effect, not glue." }
+    },
+    {
+      id: "params1",
+      level: "Core parameters",
+      title: "3. Decay, pre-delay, and size",
+      mins: 12,
+      essence: "Decay says how long. Pre-delay says how far. Size says how big.",
+      body: [
+        "Decay time (often labelled RT60) is how long the tail takes to fall 60 dB. In practice you hear the first 15\u201325 dB of it, so a '3 s decay' sounds like roughly a second and a half of audible tail. Judge decay by ear in context, not by the number \u2014 but know the ranges: ambience 0.15\u20130.5 s, room 0.3\u20131.2 s, chamber 1\u20132.5 s, plate 1.5\u20133.5 s, hall 2\u20134.5 s, cathedral 4\u20138 s.",
+        "Pre-delay is the gap between the dry transient and the first reflections arriving. It does two jobs at once. Perceptually, more pre-delay reads as 'the source is farther from the walls' \u2014 the direct sound stays clear and the space sits behind it. Musically, it protects intelligibility: consonants land before the wash starts. 10\u201330 ms suits most vocals; 40\u201380 ms (even tempo-synced) is a deliberate effect for big ballads and drum rooms.",
+        "Size (room size / scale) changes the spacing of reflections. A bigger size stretches the gaps between early reflections and darkens the colour slightly; smaller compresses them. Size and decay are cousins but not twins: you can have a large, dead room (big, short) or a small, lively one (small, long).",
+        "The practical sequence: set decay to fit the song's space and tempo, set pre-delay to keep the lyric/transient intelligible, then set level last. Beginners set level first, wonder why it is muddy, and reach for EQ to fix a timing problem."
+      ],
+      table: {
+        head: ["Parameter", "Perceived effect of increasing it", "Typical range"],
+        rows: [
+          ["Decay", "Bigger space, longer tail, more wash", "0.2 s ambience \u2192 6 s cathedral"],
+          ["Pre-delay", "Source feels farther from walls; clearer transients", "0\u201320 ms subtle \xB7 20\u201360 ms vocal clarity \xB7 80 ms+ effect"],
+          ["Size", "Reflections spread out; slightly darker, larger room", "0.5\xD7 tight closet \u2192 2\xD7 warehouse"]
+        ]
+      },
+      callout: { kind: "warn", title: "Long decay + fast tempo = mud", text: "At 120 BPM a beat is 500 ms. A 3 s decay stacks roughly six tails on top of each other. If the arrangement is busy or fast, cut decay roughly in half, or duck the reverb (lesson 9) so the tail only blooms in the gaps." },
+      tryIt: "In the Playground: set Hall, decay 2.5 s, wet 30%. Now raise pre-delay from 0 to 60 ms. The singer steps forward even though nothing got louder. That is pre-delay doing its job.",
+      check: { q: "Lyrics are clear dry, but vanish when the reverb comes up \u2014 same decay, same level. First knob to try?", options: ["Raise pre-delay to 20\u201340 ms", "Shorten decay to under 0.5 s", "Lower the size control", "Turn damping fully down"], answer: 0, why: "Pre-delay separates the transient from the tail onset, restoring intelligibility without losing the space. Shortening decay also works but changes the room you chose." }
+    },
+    {
+      id: "params2",
+      level: "Core parameters",
+      title: "4. Damping, EQ, diffusion, and stereo",
+      mins: 12,
+      essence: "These four decide whether the tail sounds expensive or cheap.",
+      body: [
+        "Damping (high-frequency decay) controls how fast the top end dies inside the tail. Real air and soft furnishings absorb highs, so natural tails darken as they fade. Low damping = bright, splashy, lively tail (plate, spring, tiled room). High damping = dark, warm, distant tail (carpeted hall, source behind a wall). If a reverb sounds harsh or fizzy, damping is usually the fix \u2014 before EQ.",
+        "Reverb EQ shapes only the wet signal. The two moves that matter most: high-pass the return around 150\u2013250 Hz so the tail does not fight the kick and bass (lesson 8), and a gentle high shelf cut or boost to taste. Most plug-ins now expose input EQ (what enters the space) and output EQ (what the tail sounds like leaving it); output EQ is the one you will use constantly.",
+        "Diffusion controls how smooth and merged the reflections are. Low diffusion: you can hear individual fluttering reflections \u2014 roomy, vintage, a bit cheap on long decays. High diffusion: a smooth, seamless wash. For long decays, diffusion below ~70% usually sounds like a shower stall. Raise diffusion as decay rises.",
+        "Stereo width / decorrelation: real spaces return decorrelated left/right sound, which is why reverb feels wide. Widening by decorrelating helps ambience and pads; on a lead vocal, excessive width blurs the centre image. Keep mono-compatible: check the mix in mono \u2014 if the vocal thins out, the reverb is carrying width it should not."
+      ],
+      keyPoints: [
+        "Damping \u2191 = darker, mellower tail. Bright/harsh tail? Add damping first.",
+        "EQ the return, not the source: HPF 150\u2013250 Hz almost always.",
+        "Long decay needs high diffusion. Low diffusion + long decay = flutter echoes.",
+        "Stereo width is free glue on backing parts; on leads, protect the centre image."
+      ],
+      callout: { kind: "rule", title: "Diagnose in this order", text: "Tail too bright \u2192 damping. Tail too boomy \u2192 return HPF. Tail sounds like fluttering drops \u2192 diffusion. Tail sounds distant even at low level \u2192 pre-delay/size. Fix timing and tone before level; level is the last resort, not the first." },
+      tryIt: "Playground \u2192 Hall, wet 35%. Sweep damping from dark to bright. Notice the same decay can sound like a wooden hall or a swimming pool depending on this one control.",
+      check: { q: "The tail has a fizzy, splashy top end that hurts on headphones. Decisive first move?", options: ["Increase damping (HF decay)", "Shorten pre-delay", "Raise diffusion to 100% and stop", "Compress the dry vocal harder"], answer: 0, why: "Fizz is high-frequency energy living too long in the tail. Damping kills HF decay directly. Diffusion smooths it but does not remove the brightness." }
+    },
+    {
+      id: "params3",
+      level: "Core parameters",
+      title: "5. Mix, early/late balance, and modulation",
+      mins: 10,
+      essence: "Wet level places the source in the room. Early/late balance decides close vs far.",
+      body: [
+        "Mix (wet/dry) on a send is really 'how much room'. On a vocal bus, professional wet levels are often lower than beginners expect \u2014 15\u201330% with the fader method, or equivalent. If you can clearly hear the tail as a separate event on a lead vocal, you are probably 5\u201310 dB too wet.",
+        "Early reflections vs late tail: early reflections (first ~50\u201380 ms) carry size, character, and perceived distance; the late tail carries the 'space' wash. Many reverbs let you balance them. Too much early = fluttery, boxy, cheap. Too little early = the source sounds detached from its own tail, like a vocal pasted onto a foghorn. A touch of early energy glues source to space.",
+        "Modulation (chorusing the tail) moves the reflection pattern slightly over time. A little makes long reverbs feel alive and hides the static, looped quality of algorithmic tails \u2014 classic on 80s plates and halls. Too much and the tail goes seasick, pitchy, and video-game-like. If you hear wobble, halve it.",
+        "Freeze / hold (where available) loops the tail infinitely. Not a mixing tool \u2014 a sound-design tool for drones and transitions. Know it exists; reach for it rarely."
+      ],
+      callout: { kind: "warn", title: "The solo trap", text: "Reverb judged solo needs roughly twice the level it needs in the mix. Always make wet-level decisions with the full arrangement playing, then glance at the solo. If it sounds perfect solo, it is too wet in the mix." },
+      tryIt: "Playground \u2192 Cathedral at 18% wet, then 35%. At 18% in a full loop it sits behind the melody; at 35% it becomes the melody. Find the level where you stop noticing it \u2014 then stop turning it up.",
+      check: { q: "The vocal sounds 'pasted on' \u2014 dry voice floating in front of a disconnected wash behind it. Most likely cause?", options: ["Too little early-reflection energy relative to the tail", "Decay too short", "Damping too high", "Pre-delay at zero"], answer: 0, why: "Early reflections are what perceptually attach a source to its space. A tail-only wash with no early energy sounds detached. Raise the early balance slightly." }
+    },
+    {
+      id: "algo",
+      level: "Under the hood",
+      title: "6. How reverbs are made: convolution vs algorithmic vs plate/spring",
+      mins: 12,
+      essence: "The algorithm decides the ceiling. You still make the choices.",
+      body: [
+        "Convolution reverb plays back a recorded impulse response (IR): a loud burst or sweep captured in a real space, or a synthesized noise tail. Strengths: real spaces sound real, early reflections are exact, character is captured perfectly including the gear used to record it. Weaknesses: you get the room you captured \u2014 changing decay means stretching the IR, which shifts pitch/formants slightly; IR libraries can also be huge and static.",
+        "Algorithmic reverb (including modern feedback-delay-network designs) synthesizes reflections with maths. Strengths: every parameter morphs smoothly, decay and diffusion are independent, modulation is natural. Weaknesses: cheap algorithms sound metallic \u2014 hearable ringing at specific pitches, especially on sparse material. You pay for smoothness in CPU and quality algorithms now rival convolution on halls and plates.",
+        "Plate and spring reverbs are physical devices simulated either way, but the character differs: a tank or sheet has resonances that ring at tuned frequencies, which is exactly the metallic shimmer/jangle you hear. Convolution plate IRs capture one sheet frozen; algorithmic plates let you drive the sheet harder or softer.",
+        "Practical matching: sparse, exposed material (solo piano, voice) exposes algorithmic metallic ringing \u2014 convolution or a top-tier algorithm earns its keep. Dense mixes hide the difference entirely; use whichever is faster. Nobody in a full mix at 120 BPM ever said 'that tail was algorithmic'."
+      ],
+      table: {
+        head: ["Approach", "Best at", "Watch out for"],
+        rows: [
+          ["Convolution", "Real rooms, exact early reflections, character spaces", "Decay stretching shifts tone; static feel"],
+          ["Algorithmic", "Smooth parameter morphing, modulation, long smooth halls", "Metallic ringing on exposed material"],
+          ["Plate / spring (either)", "Vocal sheen, guitar character", "Resonant jangle on vocals if overdriven"]
+        ]
+      },
+      callout: { kind: "rule", title: "Don't buy your way out", text: "A $300 convolution library will not fix a 6 s decay on a fast pop vocal. Algorithm choice is the last 10%. Type, decay, pre-delay, EQ, and level are the first 90% \u2014 and they are free in every plug-in you already own." },
+      tryIt: "In the Playground everything is synthesized convolution-style IRs generated live. Switch to Plate and push wet to 50%: hear the metallic resonances \u2014 that is a sheet ringing, approximated.",
+      check: { q: "A solo felt piano reveals a faint metallic 'boing' ringing under notes. Most likely cause and fix?", options: ["Cheap algorithmic reverb ringing \u2014 try a convolution IR or higher-quality algorithm", "Pre-delay too long", "Too much stereo width", "Damping too low"], answer: 0, why: "Audible pitched ringing on sparse material is the fingerprint of a low-grade algorithm. A captured IR or better algorithm removes it; parameter tweaks usually cannot." }
+    },
+    {
+      id: "vocals",
+      level: "By source",
+      title: "7. Vocals: clarity first, space second",
+      mins: 12,
+      essence: "The lead vocal is the last thing you may bury. Reverb must serve the lyric.",
+      body: [
+        "Start with a short plate or ambience for verses \u2014 often 1.2\u20132 s decay, 15\u201330 ms pre-delay, wet tucked so the tail is felt in pauses between phrases, not heard under words. The sign you have it right: mute the reverb and the vocal sounds suddenly naked and close; unmute and it sounds like the same singer, same distance, in a nicer room.",
+        "Choruses can afford longer: hall or long plate, decay 2.5\u20133.5 s, pre-delay 30\u201360 ms so consonants punch through. Automation is the professional move \u2014 riding the send between verse and chorus beats one compromise setting. If you automate one thing in this course, automate vocal reverb level by section.",
+        "Backing vocals take more reverb than the lead, almost always. They can sit farther back, wider, and wetter \u2014 that contrast is what makes the lead feel upfront. Doubling strategy: lead dry-ish + short, doubles wetter + longer, is how 'huge' pop vocals are actually built.",
+        "Intelligibility killers on vocals, in order: pre-delay near zero with long decay, wet level too high, low-mid buildup in the tail (fix with return EQ around 300\u2013500 Hz), and a decay that fights the tempo. Fix in that order."
+      ],
+      callout: { kind: "rule", title: "Reverb lives in the gaps", text: "You judge vocal reverb in the pauses between phrases, not under the words. If words stay clear but phrase endings bloom beautifully, you are done. If the tail is audible during words, lower the level or raise pre-delay \u2014 do not touch the dry vocal." },
+      tryIt: "Playground has no vocal; use the melody part. Set Plate, decay ~2 s, pre-delay 25 ms, wet ~22%. Listen to note endings. Now chorus section: decay 3.2 s, pre-delay 45 ms, wet ~27%. Same source, bigger room \u2014 that contrast is verse/chorus automation.",
+      check: { q: "Verse vocal is perfect, chorus feels small. Highest-leverage automated change?", options: ["Raise the chorus send: longer decay + slightly more wet, keep pre-delay up", "Brighten the dry vocal EQ", "Add a second compressor", "Lower the verse reverb to zero"], answer: 0, why: "Section contrast is built with send automation. Longer decay and a touch more level in the chorus, with pre-delay protecting the lyric, is the standard move." }
+    },
+    {
+      id: "drums",
+      level: "By source",
+      title: "8. Drums and percussion: room is a drum",
+      mins: 11,
+      essence: "The 'room mic' sound is reverb with a job: size and glue, not wash.",
+      body: [
+        "Drum reverb usually starts as ambience: short decay (0.3\u20131.0 s), strong early reflections, moderate pre-delay (10\u201325 ms) so the stick attack stays crisp, then the tail dies before the next hit matters. On a close-miked kit, a room/ambience return fused across the kit is what turns five microphones into one instrument.",
+        "Snare is the classic trap. A long bright tail on the snare fights the vocal every time it hits, and at pop tempos the tails stack into noise. Keep snare sends short and darker than you think; if you want drama, use a gated or ducked long reverb (lesson 9) so the tail blooms only after the hit, in the gap.",
+        "The kick almost never needs audible reverb \u2014 its low end in a tail becomes mud and eats headroom. High-pass the drum room return at 200\u2013300 Hz as a default. Toms and overheads take more room than kick/snare close mics; cymbals take the least of all.",
+        "Room placement trick: a short room reverb with a slightly longer pre-delay on toms makes the kit sound bigger without moving the snare. Depth in a drum mix is built source by source, not with one wet wash over everything."
+      ],
+      callout: { kind: "warn", title: "The 200 Hz rule", text: "High-pass nearly every reverb return at 150\u2013250 Hz (drums 200\u2013300 Hz). Low-frequency tail energy is inaudible as space and pure damage as mud. This single move fixes more 'my mix is boomy when I add reverb' problems than any other in this course." },
+      tryIt: "Playground \u2192 Drums source, Room type. Wet 25%, decay 0.8 s. Now bypass (section 11) and compare: bypassed kit should feel close and dead; with room it should feel like one kit in one place. Then push wet to 45% and hear the snare start fighting everything.",
+      check: { q: "Adding room reverb to the kit makes the low end blur and the mix feel boomy. First fix?", options: ["High-pass the reverb return at 200\u2013300 Hz", "Shorten the snare decay", "Raise pre-delay to 80 ms", "Reduce diffusion"], answer: 0, why: "Kick/tom low end ringing in the tail is the usual culprit. The return HPF removes it while keeping the size and glue the room reverb was adding." }
+    },
+    {
+      id: "advanced",
+      level: "Advanced techniques",
+      title: "9. Ducking, gating, tempo sync, and sends vs inserts",
+      mins: 14,
+      essence: "Professional reverb is mostly automation and routing, not plug-in choice.",
+      body: [
+        "Sends (parallel) vs inserts: a reverb on a send is shared \u2014 one hall feeds vocals, drums, and guitars, so everything lives in the same acoustic world. That shared space is glue. Inserts are for when a source needs its own private space (one vocal, one snare) or a 100% wet effect (throws, drones, reverse tails). Default to sends; justify inserts.",
+        "Ducking (sidechain compression on the return, keyed by the dry source) lets you run a long, lush reverb at a high level while the source plays, and have the tail bloom only in the gaps. This is the single most valuable advanced technique in modern pop: huge choruses, intelligible lyrics. Key the compressor from the dry vocal, fast attack, release timed to the tempo.",
+        "Gated reverb (the 80s drum sound) is the extreme version: the tail is cut off abruptly by a gate, usually keyed to the source itself. Decay settings become the gate length. It reads as size without wash. Subtle gating/ducking on snare remains a legitimate modern tool; full Phil Collins is a style choice.",
+        "Tempo sync: decay and pre-delay can be musical. Pre-delay at a 16th or dotted-8th makes tails groove with the track. Decay near 1\u20132 beats for rhythmic parts. Rule of thumb: if the tail rhythmically collides with the next phrase, you will hear it instantly once you sync pre-delay \u2014 use that as a diagnostic, then detune slightly."
+      ],
+      keyPoints: [
+        "Shared send = one world, glued mix. Insert = private space or effect.",
+        "Ducking: long tail, low pump under words, bloom in gaps. The modern pop default.",
+        "Gate: 80s drama, modern subtlety. Tail length becomes gate length.",
+        "Sync pre-delay to 16ths/dotted 8ths to make reverb groove \u2014 then back off if it clashes."
+      ],
+      callout: { kind: "rule", title: "Two reverbs max on a lead", text: "A short one for placement (ambience/plate, dry-ish) and a long one for sections (hall, ducked, automated) covers essentially every professional vocal. A third reverb on the same source is almost always indecision, not design." },
+      tryIt: "In the Playground, enable Ducking with the melody source and a Hall at 35% wet. The tail now surges in the gaps between notes instead of under them. Compare bypass vs ducked at the same wet level \u2014 ducked wins every time on busy material.",
+      check: { q: "You want a huge 4 s hall on the chorus vocal, but the lyric must stay intelligible. Best technique?", options: ["Ducked long reverb: sidechain the return from the dry vocal", "Raise pre-delay to 200 ms", "Switch to spring reverb", "High-pass the dry vocal"], answer: 0, why: "Ducking gives you the long tail's size in the gaps while clearing space under the words. Extreme pre-delay just delays the same problem." }
+    },
+    {
+      id: "mix",
+      level: "In the mix",
+      title: "10. Reverb in a full mix: depth, masking, and mono",
+      mins: 12,
+      essence: "Mix decisions are relative. The quietest reverb in the mix is often the loudest problem.",
+      body: [
+        "Depth map: dry and close claims the front (lead vocal, kick). Short ambience sits just behind. Medium rooms mid-field (backing vocals, guitars). Long halls at the back (pads, strings, drama). If two sources claim the same depth with long tails, they mask each other \u2014 assign depths deliberately instead of letting presets decide.",
+        "Masking rule: a tail masks whatever occupies its frequency range while it decays. Long bright tails on guitars mask vocal sibilance; long low tails mask bass. EQ returns into their own lane: vocals 300 Hz\u20138 kHz presence lives in the dry signal; keep the tail darker and lower-mid-leaning so it fills under, not over, the words.",
+        "Automation > plug-in shopping. Ride sends by section (verse dry, chorus wet), throw reverb on phrase endings ('reverb throws'), and duck under busy moments. A single automated plate plus one hall, ridden well, beats four static reverbs.",
+        "Mono check: sum to mono while listening. Chorus/mono-compatibility problems and excessive decorrelated width show up immediately as thinning or hollowness. Also check at low volume: if the space disappears at low level but words stay clear, the balance is right; if mud remains, the tail is too low-frequency-heavy."
+      ],
+      callout: { kind: "warn", title: "Sight unseen, proportionately", text: "If you cannot hum the arrangement's depth map \u2014 who is front, who is back, and which sources share a space \u2014 no preset will save the mix. Draw the map in 60 seconds before opening the first reverb: front / mid / back, and one shared room per lane." },
+      tryIt: "Playground: set the melody to Plate (front-mid). Switch source to the pad-like long tail test in the Reference? Simpler: in the Playground, alternate Melody \u2192 Drums at Hall 35% wet. The same tail that flatters the melody smears the drums. That is masking \u2014 type and amount must be per-source, not global.",
+      check: { q: "In mono, the lead vocal thins out and the mix feels hollow, though stereo sounds great. Most likely cause?", times: "12", options: ["Over-decorrelated stereo reverb carrying the vocal width", "Decay too short", "Pre-delay too long", "Damping too high"], answer: 0, why: "Excessively decorrelated wet signal cancels in mono. Narrow the return or reduce its width/level so the centre image comes from the dry vocal." }
+    },
+    {
+      id: "workflow",
+      level: "Workflow",
+      title: "11. A repeatable workflow, and the A/B discipline",
+      mins: 10,
+      essence: "Same order every time: space, timing, tone, level, automation. In that order.",
+      body: [
+        "Step 1 \u2014 Space: name the room in one sentence ('small bright studio, singer close'). Pick the type that is that room. Step 2 \u2014 Timing: decay to fit tempo and arrangement density, pre-delay to protect transients. Step 3 \u2014 Tone: damping, then return EQ (HPF first). Step 4 \u2014 Level: set wet in the full mix, check in the gaps. Step 5 \u2014 Automation: sections, throws, ducking. Skipping to step 4 is why most reverb sounds wrong.",
+        "Bypass discipline: toggle the return on/off at musical speed (every 2\u20134 bars), not soloed, not frozen. You are listening for 'does the mix still sound like the same song, just in a place?' \u2014 not 'is the tail pleasing in isolation?'. If bypassed sounds broken (naked, close, dead), the reverb is doing its job. If bypassed sounds fine, the reverb is decoration you can usually halve.",
+        "Level-matching warning: louder almost always sounds better in A/B. When comparing presets, match loudness within ~1 dB or your ears will pick the loudest tail every time and call it 'best'. Lower the winning preset's level and compare again.",
+        "Print your decisions: once a vocal reverb works, note type/decay/pre-delay/wet in the session. The Cheat Sheet tab is exactly that notebook, pre-filled with starting points per source. Templates beat memory under deadline."
+      ],
+      callout: { kind: "rule", title: "The 60-second preset rule", text: "If a preset does not survive a 60-second trial in the full mix, change type \u2014 do not spend 20 minutes EQing a cathedral into sounding like a room. The right family first makes every later parameter easier." },
+      tryIt: "Use the Playground bypass button every few bars while cycling types. You will notice your preference shifts when level-matched and in context \u2014 that shift is the lesson.",
+      check: { q: "Preset A sounds obviously 'better' than B in A/B, but A is 4 dB louder overall. Correct procedure?", options: ["Level-match within ~1 dB, then compare again", "Trust A \u2014 louder usually means better reverb", "Solo both tails to decide", "Add more wet to A"], answer: 0, why: "Loudness bias dominates A/B preference. Match levels first; much of the perceived 'quality' gap evaporates, and the real differences (type, decay, tone) become audible." }
+    },
+    {
+      id: "when-not",
+      level: "Judgment",
+      title: "12. When NOT to use reverb",
+      mins: 10,
+      essence: "The most expensive-sounding mixes often have the least audible reverb. Here is when zero is correct.",
+      body: [
+        "Not on the kick drum (audible tail). Not on the bass synth or low piano octaves \u2014 the tail is mud with a fader. Not on every guitar: one dry-ish rhythm guitar in front of a wet lead creates contrast; everything wet at once creates a swimming pool. Contrast is the mix; uniformity is fog.",
+        "Not when the arrangement is already dense and fast, unless it is ambience-short or ducked. Density is the budget: every additional source and every additional 100 ms of decay spends it. Spend the budget on the lead vocal and one drama element, not spread evenly.",
+        "Not as a fix for a bad recording. Reverb hides dryness; it does not fix a vocal recorded in a reflective bathroom (you cannot subtract a room with more room), a pitch problem, or a timing problem. If the dry track offends you before reverb, reverb will offend you more, later, with tail attached.",
+        "And not by default on every channel. The test from lesson 11 applies: bypass it. If bypass sounds as good or better in context, the reverb loses its job. Silence \u2014 a dry, present source \u2014 is a legitimate depth position. Front of the mix is a place too."
+      ],
+      keyPoints: [
+        "Kick, bass lows, low piano: no audible tail. HPF the return if anything.",
+        "Dense + fast arrangement: short ambience or ducked reverb only.",
+        "Reverb cannot fix a bad room recording or a performance problem.",
+        "Dry/front is a valid mix position. Bypass is the judge."
+      ],
+      callout: { kind: "rule", title: "Spend the space budget on one star", text: "Pick the element that gets the big space (usually the lead vocal or one synth) and keep everything else a lane behind and a decay shorter. When everything is epic, nothing is." },
+      tryIt: "Playground \u2192 Drums, Hall, 40% wet. Push it until the loop smears, then cut to Room at 18%. The second setting is not 'less impressive' \u2014 it is a drum kit instead of fog. That conversion is the whole skill.",
+      check: { q: "A busy 140 BPM dance track sounds washed-out after adding a hall to every synth. Best first correction?", options: ["Remove/shorten most of them; keep space for the lead element, restore clarity", "Add more reverb to the kick for glue", "Raise all wet levels for cohesion", "Use cathedral on the pads instead"], answer: 0, why: "Density is the budget. At fast tempos, long tails stack and mask. Concentrate the space on the star element; keep the rest short or dry." }
+    }
+  ];
+  var QUIZ = [
+    { q: "A vocal must stay intimate and upfront, but needs sheen. First choice?", options: ["Cathedral, 6 s decay", "Plate, moderate decay, moderate pre-delay", "Spring at 40% wet", "Hall, 5 s decay"], answer: 1, why: "Plate: bright, smooth, fast onset, little perceived distance. Cathedral/long hall push the singer back." },
+    { q: "Lyrics blur only when reverb is added; decay and level are already sensible. Try first:", options: ["Raise pre-delay to ~20\u201340 ms", "Cut dry vocal highs", "Shorten decay below 0.4 s", "Lower size"], answer: 0, why: "Pre-delay separates consonants from the tail onset, restoring intelligibility without changing the room." },
+    { q: "Tail sounds fizzy and harsh on headphones. Decisive move:", options: ["More diffusion", "Increase damping (HF decay)", "Longer pre-delay", "Mono the return"], answer: 1, why: "Fizz = highs living too long. Damping shortens HF decay directly." },
+    { q: "Drum room makes the mix boomy. First fix:", options: ["HPF the reverb return at 200\u2013300 Hz", "Shorten snare decay", "Raise pre-delay to 80 ms", "Reduce diffusion"], answer: 0, why: "Low-end tail energy is mud, not space. Filter the return." },
+    { q: "Solo piano reveals metallic ringing under notes. Likely cause:", options: ["Cheap algorithmic reverb", "Pre-delay too long", "Too much width", "Damping too low"], answer: 0, why: "Pitched ringing on sparse material is the low-grade algorithmic fingerprint. Try convolution or a better algorithm." },
+    { q: "You want a huge chorus hall with a clear lyric. Best technique:", options: ["Ducked reverb keyed by the dry vocal", "200 ms pre-delay", "Spring reverb", "HPF the dry vocal"], answer: 0, why: "Sidechain ducking: tail blooms in gaps, words stay clear underneath." },
+    { q: "Vocal sounds pasted onto a disconnected wash. Most likely:", options: ["Too little early-reflection energy", "Decay too short", "Damping too high", "Pre-delay zero"], answer: 0, why: "Early reflections attach source to space. Raise early balance slightly." },
+    { q: "Preset A 'wins' the A/B but is 4 dB louder. Correct procedure:", options: ["Trust A", "Level-match within ~1 dB and re-listen", "Solo the tails", "Add wet to A"], answer: 1, why: "Loudness bias. Match levels or you are choosing volume, not reverb." },
+    { q: "Busy 140 BPM track turns to fog with halls on every synth. Best correction:", options: ["More reverb on the kick", "Concentrate space on the lead element; shorten/remove elsewhere", "Cathedral pads", "Raise all wet levels"], answer: 1, why: "Density budget. At fast tempos tails stack; spend space on the star only." },
+    { q: "In mono the lead thins out; stereo sounds great. Likely cause:", options: ["Over-decorrelated wet width", "Decay too short", "Pre-delay too long", "Damping too high"], answer: 0, why: "Decorrelated wet cancels in mono. Narrow/reduce the return; centre image should come from the dry." },
+    { q: "First three decisions, in order, before touching wet level:", options: ["Preset \u2192 level \u2192 EQ", "Space/type \u2192 decay & pre-delay \u2192 level (with EQ after timing)", "EQ \u2192 compression \u2192 reverb", "Size \u2192 modulation \u2192 freeze"], answer: 1, why: "Workflow order: space, timing, tone, level, automation. Level is fourth, not first." },
+    { q: "Which source most often gets NO audible reverb in a pro mix?", options: ["Lead vocal", "Backing vocals", "Kick drum", "Pads"], answer: 2, why: "Kick low end in a tail is pure mud. Dry/front position is correct; HPF any room return heavily." }
+  ];
+  var CHEATSHEET = [
+    { title: "Lead vocal \u2014 verse", rows: [["Type", "Plate or ambience"], ["Decay", "1.2\u20132 s"], ["Pre-delay", "15\u201330 ms"], ["Wet (send)", "Tucked: felt in phrase gaps"], ["Damping", "Medium"], ["Watch", "Words under tail \u2192 raise pre-delay, lower wet"]] },
+    { title: "Lead vocal \u2014 chorus", rows: [["Type", "Hall or long plate (ducked)"], ["Decay", "2.5\u20133.5 s"], ["Pre-delay", "30\u201360 ms"], ["Wet", "+2\u20134 dB vs verse (automate)"], ["Damping", "Medium-high"], ["Watch", "Duck it; lyric never waits for the tail"]] },
+    { title: "Backing vocals / doubles", rows: [["Type", "Same family as lead, longer"], ["Decay", "Lead decay \xD7 1.3"], ["Wet", "Wetter and wider than lead"], ["Watch", "Keep centre image = lead only"]] },
+    { title: "Snare", rows: [["Type", "Room / ambience; gated or ducked long as drama"], ["Decay", "0.3\u20130.9 s (short) "], ["Pre-delay", "10\u201325 ms"], ["Watch", "Bright long tail fights vocal every hit"]] },
+    { title: "Drum kit room", rows: [["Type", "Room / chamber"], ["Decay", "0.5\u20131.2 s"], ["Return HPF", "200\u2013300 Hz \u2014 non-negotiable"], ["Watch", "Boom = kick in the return"]] },
+    { title: "Guitars / synths (rhythm)", rows: [["Type", "Ambience / short room"], ["Decay", "0.4\u20131 s"], ["Watch", "One dry, one wet \u2014 contrast, not uniform fog"]] },
+    { title: "Pads / strings (back lane)", rows: [["Type", "Hall"], ["Decay", "2.5\u20134.5 s, high diffusion"], ["Watch", "They sit at the back; HPF return 150\u2013250 Hz"]] },
+    { title: "Kick & bass", rows: [["Type", "None (audible)"], ["Decay", "\u2014"], ["Watch", "If a return catches them, HPF it hard"]] }
+  ];
+  var GLOSSARY = [
+    ["Decay / RT60", "Time for the tail to fall 60 dB. You hear roughly the first 15\u201325 dB, so audible tail \u2248 \u2153 of the RT60 number."],
+    ["Pre-delay", "Gap before first reflections. More = source farther from walls, clearer transients."],
+    ["Early reflections", "First ~50\u201380 ms of reflections. Carry size, character, distance \u2014 and glue source to space."],
+    ["Late tail / diffusion", "The dense wash after early reflections. Diffusion = how smooth/merged it is."],
+    ["Damping", "How fast highs die in the tail. The brightness knob."],
+    ["Impulse response (IR)", "A recording of a space's reflection pattern, played back by convolution reverb."],
+    ["Ducking", "Sidechain-compressing the reverb return, keyed by the dry source, so the tail blooms in gaps."],
+    ["Gate (gated reverb)", "Tail cut off abruptly by a gate \u2014 80s drum drama, subtle modern tool."],
+    ["Return", "The shared reverb bus that sources send to (parallel processing)."],
+    ["Throw", "Automated burst of reverb on a phrase ending."],
+    ["HPF the return", "High-pass filter after the reverb (only the wet signal) to keep lows out of the tail. Default 150\u2013250 Hz."]
+  ];
+  var MISTAKES = [
+    "Judging wet level solo. In-context needs half the level you think.",
+    "Pre-delay at 0 with a long decay \u2014 guaranteed lyric burial.",
+    "No HPF on the return. Low-end tail = instant mud.",
+    "Long decay on fast, dense arrangements. Tails stack ~6 deep at 3 s / 120 BPM.",
+    "EQing a wrong-type preset for 20 minutes instead of switching family in 60 seconds.",
+    "A/Bing at unmatched loudness \u2014 choosing volume, not reverb.",
+    "One compromise vocal setting for verse and chorus instead of automating the send.",
+    "Reverb on kick/bass lows. Inaudible as space, pure damage as mud.",
+    "Low diffusion + long decay = fluttery shower-stall echoes.",
+    "Trying to fix a bad room recording with more reverb. You cannot subtract a room by adding one."
+  ];
+
+  // ../../tmp/osbuild/prep2/reverb-masterclass/audio.js
+  var TYPES = {
+    ambience: { n: "Ambience", d: 0.4, er: 10, span: 0.03, fade: 2e-3, modes: 0, note: "0.2\u20130.5 s \xB7 distance without tail" },
+    room: { n: "Room", d: 0.9, er: 8, span: 0.05, fade: 8e-3, modes: 0, note: "0.3\u20131.2 s \xB7 believable small space" },
+    chamber: { n: "Chamber", d: 1.8, er: 12, span: 0.07, fade: 0.015, modes: 0, note: "1\u20132.5 s \xB7 bright character room" },
+    plate: { n: "Plate", d: 2.2, er: 0, span: 0.01, fade: 1e-3, modes: 9, note: "1.5\u20133.5 s \xB7 vocal sheen, no room" },
+    hall: { n: "Hall", d: 3.2, er: 16, span: 0.09, fade: 0.03, modes: 0, note: "2\u20134.5 s \xB7 smooth long bloom" },
+    cathedral: { n: "Cathedral", d: 5.5, er: 18, span: 0.12, fade: 0.05, modes: 0, note: "4\u20138 s \xB7 extreme wash" },
+    spring: { n: "Spring", d: 1.6, er: 0, span: 0.01, fade: 1e-3, modes: 5, chirp: 1, note: "Metallic splash \xB7 guitar character" }
+  };
+  var rnd = () => Math.random() * 2 - 1;
+  var TAU = Math.PI * 2;
+  function makeIR(ctx, type, decay, damp) {
+    const sr = ctx.sampleRate, P = TYPES[type];
+    const len = Math.ceil(sr * Math.min(8, decay * 1.1 + 0.15));
+    const ir = ctx.createBuffer(2, len, sr);
+    for (let ch = 0; ch < 2; ch++) {
+      const d = ir.getChannelData(ch);
+      for (let i = 0; i < P.er; i++) {
+        const pos = Math.floor((3e-3 + Math.random() * P.span) * sr);
+        d[pos] += rnd() * 0.7 * (1 - pos / (P.span * sr + 1) * 0.6);
+      }
+      const modes = Array.from({ length: P.modes }, () => ({ w: TAU * (200 + Math.random() * 3e3), p: Math.random() * TAU, a: 0.04 + Math.random() * 0.08 }));
+      let l1 = 0, l2 = 0;
+      for (let i = 0; i < len; i++) {
+        const t = i / sr;
+        const env = Math.exp(-6.908 * t / decay) * Math.min(1, t / (P.fade + 4e-3));
+        let v = rnd() * env;
+        for (const m of modes) v += Math.sin(m.w * t + m.p) * m.a * env;
+        if (P.chirp) v += Math.sin(TAU * (80 + t * 60) * t) * 0.1 * Math.exp(-t * 5);
+        const a = Math.max(0.04, 1 - damp * 0.96 * (0.2 + 0.8 * Math.min(1, t / (decay * 0.7))));
+        l1 += a * (v - l1);
+        l2 += a * (l1 - l2);
+        d[i] += l2;
+      }
+    }
+    return ir;
+  }
+  var MEL = [12, , , 9, , , 7, , 4, , , 7, , 9, , , 12, , , 16, , , 14, , 12, , 9, , 7, , , ,];
+  var Reverb = class {
+    constructor() {
+      this.s = { type: "plate", decay: 2.2, pre: 25, wet: 26, damp: 0.45, hpf: 180, src: "melody", duck: false, bypass: false };
+      this.playing = false;
+      this.hits = [];
+      this.freq = new Uint8Array(512);
+    }
+    init() {
+      if (this.ctx) return this.ctx;
+      const c = this.ctx = new (window.AudioContext || window.webkitAudioContext)({ latencyHint: "interactive" });
+      const out = this.out = c.createGain();
+      out.gain.value = 0.9;
+      const lim = c.createDynamicsCompressor();
+      Object.entries({ threshold: -8, knee: 10, ratio: 8, attack: 3e-3, release: 0.2 }).forEach(([k, v]) => lim[k].value = v);
+      const an = this.an = c.createAnalyser();
+      an.fftSize = 1024;
+      an.smoothingTimeConstant = 0.78;
+      out.connect(lim);
+      lim.connect(an);
+      an.connect(c.destination);
+      this.bus = c.createGain();
+      this.bus.connect(out);
+      this.pre = c.createDelay(0.5);
+      this.send = c.createGain();
+      this.bus.connect(this.pre);
+      this.pre.connect(this.send);
+      this.hp = c.createBiquadFilter();
+      this.hp.type = "highpass";
+      this.lp = c.createBiquadFilter();
+      this.lp.type = "lowpass";
+      this.duck = c.createGain();
+      this.slots = [0, 1].map(() => {
+        const conv = c.createConvolver(), g = c.createGain();
+        g.gain.value = 0;
+        this.send.connect(conv);
+        conv.connect(g);
+        g.connect(this.hp);
+        return { conv, g };
+      });
+      this.hp.connect(this.lp);
+      this.lp.connect(this.duck);
+      this.duck.connect(out);
+      this.cur = -1;
+      this.nz = c.createBuffer(1, c.sampleRate, c.sampleRate);
+      const nd = this.nz.getChannelData(0);
+      for (let i = 0; i < nd.length; i++) nd[i] = rnd();
+      this._apply(["pre", "wet", "hpf", "damp", "type"], true);
+      return c;
+    }
+    set(p) {
+      Object.assign(this.s, p);
+      if (this.ctx) this._apply(Object.keys(p));
+    }
+    _apply(ks, now = false) {
+      const s = this.s, c = this.ctx, t = c.currentTime, has = (k) => ks.includes(k);
+      if (has("pre")) this.pre.delayTime.setTargetAtTime(s.pre / 1e3, t, 0.02);
+      if (has("wet") || has("bypass")) this.send.gain.setTargetAtTime(s.bypass ? 0 : s.wet / 100 * 2.4, t, 0.03);
+      if (has("hpf")) this.hp.frequency.setTargetAtTime(s.hpf, t, 0.03);
+      if (has("damp")) this.lp.frequency.setTargetAtTime(2500 + (1 - s.damp) * 13500, t, 0.05);
+      if (has("duck") && !s.duck) this.duck.gain.setTargetAtTime(1, t, 0.05);
+      if (has("type") || has("decay") || has("damp")) {
+        clearTimeout(this._rt);
+        if (now) this._rebuild();
+        else this._rt = setTimeout(() => this._rebuild(), 120);
+      }
+    }
+    // Build the new IR on the idle convolver, then crossfade — no clicks while dragging sliders.
+    _rebuild() {
+      const c = this.ctx, t = c.currentTime, n = this.cur < 0 ? 0 : 1 - this.cur;
+      this.slots[n].conv.buffer = makeIR(c, this.s.type, this.s.decay, this.s.damp);
+      const up = this.slots[n].g.gain;
+      up.cancelScheduledValues(t);
+      up.setTargetAtTime(1, t, 0.05);
+      if (this.cur >= 0) {
+        const dn = this.slots[this.cur].g.gain;
+        dn.cancelScheduledValues(t);
+        dn.setTargetAtTime(0, t, 0.05);
+      }
+      this.cur = n;
+    }
+    // ---- voices (all go through `bus`, so the reverb treats them identically) ----
+    _env(g, t, a, d, pk) {
+      g.gain.setValueAtTime(1e-4, t);
+      g.gain.linearRampToValueAtTime(pk, t + a);
+      g.gain.exponentialRampToValueAtTime(8e-4, t + a + d);
+    }
+    _tone(type, f, t, a, d, v, f2) {
+      const c = this.ctx, o = c.createOscillator(), g = c.createGain();
+      o.type = type;
+      o.frequency.setValueAtTime(f, t);
+      if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + d * 0.4);
+      this._env(g, t, a, d, v);
+      o.connect(g);
+      g.connect(this.bus);
+      o.start(t);
+      o.stop(t + a + d + 0.05);
+    }
+    _noise(t, d, f, type, v) {
+      const c = this.ctx, s = c.createBufferSource(), fl = c.createBiquadFilter(), g = c.createGain();
+      s.buffer = this.nz;
+      fl.type = type;
+      fl.frequency.value = f;
+      fl.Q.value = 0.8;
+      this._env(g, t, 2e-3, d, v);
+      s.connect(fl);
+      fl.connect(g);
+      g.connect(this.bus);
+      s.start(t, Math.random() * 0.5, d + 0.05);
+    }
+    _hit(k, t, v) {
+      this.hits.push({ t, v, k });
+      if (this.hits.length > 80) this.hits.shift();
+      if (this.s.duck && k !== "hat" && k !== "pad") {
+        const g = this.duck.gain;
+        g.cancelScheduledValues(t);
+        g.setTargetAtTime(0.16, t, 6e-3);
+        g.setTargetAtTime(1, t + 0.05, 0.14);
+      }
+    }
+    pluck(f, t, v) {
+      this._tone("triangle", f, t, 8e-3, 0.9, v);
+      this._tone("sine", f * 2, t, 4e-3, 0.5, v * 0.3);
+    }
+    _step(n, t) {
+      const b = n % 16, src = this.s.src;
+      if (src === "melody") {
+        const m = MEL[n % 32];
+        if (m != null) {
+          this.pluck(220 * 2 ** (m / 12), t, 0.42);
+          this._hit("pluck", t, 0.6);
+        }
+        if (b === 0) this.pluck(110, t, 0.3);
+      } else if (src === "drums") {
+        if (b % 4 === 0) {
+          this._tone("sine", 150, t, 2e-3, 0.3, 0.9, 45);
+          this._hit("kick", t, 0.9);
+        }
+        if (b === 4 || b === 12) {
+          this._noise(t, 0.2, 1800, "bandpass", 0.55);
+          this._tone("triangle", 190, t, 2e-3, 0.12, 0.3);
+          this._hit("snare", t, 0.8);
+        }
+        if (b % 2 === 1) {
+          this._noise(t, 0.05, 7e3, "highpass", 0.15);
+          this._hit("hat", t, 0.25);
+        }
+      } else if (n % 32 === 0) {
+        [220, 277.18, 329.63, 440].forEach((f) => this._tone("triangle", f, t, 0.6, 3.2, 0.1));
+        this._hit("pad", t, 0.7);
+      }
+    }
+    start() {
+      this.init();
+      this.ctx.resume();
+      if (this.timer) return;
+      this.n = 0;
+      this.next = this.ctx.currentTime + 0.08;
+      this.playing = true;
+      const tick = () => {
+        while (this.next < this.ctx.currentTime + 0.2) {
+          this._step(this.n++, this.next);
+          this.next += 60 / 112 / 4;
+        }
+      };
+      tick();
+      this.timer = setInterval(tick, 40);
+    }
+    stop() {
+      clearInterval(this.timer);
+      this.timer = 0;
+      this.playing = false;
+    }
+    // scheduled notes + tail ring out naturally
+    ping() {
+      this.init();
+      this.ctx.resume();
+      const t = this.ctx.currentTime + 0.01;
+      if (this.s.src === "drums") {
+        this._noise(t, 0.2, 1800, "bandpass", 0.7);
+        this._hit("snare", t, 0.9);
+      } else {
+        this.pluck(523.25, t, 0.6);
+        this._hit("pluck", t, 0.9);
+      }
+    }
+    // Smoothed band energy 0..1 for the visuals.
+    analyse(m) {
+      if (!this.an) {
+        m.lo *= 0.9;
+        m.mid *= 0.9;
+        m.hi *= 0.9;
+        return;
+      }
+      const f = this.freq;
+      this.an.getByteFrequencyData(f);
+      const avg = (a, b) => {
+        let s = 0;
+        for (let i = a; i < b; i++) s += f[i];
+        return s / ((b - a) * 255);
+      };
+      m.lo += (avg(1, 6) - m.lo) * 0.4;
+      m.mid += (avg(7, 40) - m.mid) * 0.4;
+      m.hi += (avg(41, 200) - m.hi) * 0.4;
+    }
+  };
+
+  // ../../tmp/osbuild/prep2/reverb-masterclass/viz.js
+  var meter = { lo: 0, mid: 0, hi: 0 };
+  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function startViz(bgc, rev2) {
+    const bx = bgc.getContext("2d");
+    let W, H, sc = null;
+    const blobs = [165, 190, 150, 205, 135].map((h2) => ({ h: h2, r: 0.4 + Math.random() * 0.3, sp: 0.03 + Math.random() * 0.04, ph: Math.random() * 6.3 }));
+    const dust = Array.from({ length: 46 }, () => ({ x: Math.random(), y: Math.random(), z: 0.3 + Math.random() * 0.7 }));
+    const size = () => {
+      W = bgc.width = Math.ceil(innerWidth / 2);
+      H = bgc.height = Math.ceil(innerHeight / 2);
+    };
+    size();
+    addEventListener("resize", size);
+    function bg(t) {
+      bx.globalCompositeOperation = "source-over";
+      bx.fillStyle = "#04100e";
+      bx.fillRect(0, 0, W, H);
+      bx.globalCompositeOperation = "lighter";
+      for (const b of blobs) {
+        const x = (0.5 + Math.sin(t * b.sp + b.ph) * 0.45) * W, y = (0.5 + Math.cos(t * b.sp * 0.8 + b.ph * 1.7) * 0.45) * H;
+        const r = b.r * Math.max(W, H) * (1 + meter.lo * 0.5), g = bx.createRadialGradient(x, y, 0, x, y, r);
+        g.addColorStop(0, `hsla(${b.h + meter.hi * 40},85%,52%,${0.08 + meter.lo * 0.12 + meter.mid * 0.05})`);
+        g.addColorStop(1, "hsla(180,80%,40%,0)");
+        bx.fillStyle = g;
+        bx.fillRect(0, 0, W, H);
+      }
+      for (const d of dust) {
+        d.y -= 3e-4 * d.z * (1 + meter.mid * 8);
+        if (d.y < 0) d.y = 1;
+        bx.fillStyle = `hsla(165,90%,80%,${0.15 + d.z * 0.35 + meter.hi * 0.4})`;
+        bx.fillRect(d.x * W + Math.sin(t + d.z * 9) * 6, d.y * H, d.z * 2.2, d.z * 2.2);
+      }
+    }
+    function scope(cv) {
+      const c = cv.getContext("2d"), rings = [], parts = [], pend = [];
+      let w = 0, h2 = 0, dpr = 1, pulse = 0, org = null, lastIdle = -9, lastT = 0;
+      const fit = () => {
+        dpr = Math.min(devicePixelRatio || 1, 2);
+        w = cv.clientWidth;
+        h2 = cv.clientHeight;
+        cv.width = w * dpr;
+        cv.height = h2 * dpr;
+        c.fillStyle = "#030e0c";
+        c.fillRect(0, 0, cv.width, cv.height);
+      };
+      fit();
+      const ro = new ResizeObserver(fit);
+      ro.observe(cv);
+      cv.onpointerdown = (e) => {
+        const r = cv.getBoundingClientRect();
+        org = { x: e.clientX - r.left, y: e.clientY - r.top };
+        rev2.ping();
+        navigator.vibrate?.(8);
+      };
+      return {
+        stop() {
+          ro.disconnect();
+          cv.onpointerdown = null;
+        },
+        draw(t) {
+          const s = rev2.s, now = rev2.ctx ? rev2.ctx.currentTime : t, dt = Math.min(0.05, t - lastT || 0.016);
+          lastT = t;
+          const cx = w / 2, cy = h2 / 2, R = Math.min(w, h2) / 2, T = TYPES[s.type], hue = 190 - s.damp * 60;
+          c.setTransform(dpr, 0, 0, dpr, 0, 0);
+          c.globalCompositeOperation = "source-over";
+          c.fillStyle = "rgba(3,14,12,.2)";
+          c.fillRect(0, 0, w, h2);
+          c.globalCompositeOperation = "lighter";
+          while (rev2.hits.length && rev2.hits[0].t <= now) {
+            const k = rev2.hits.shift();
+            pulse = Math.max(pulse, k.v);
+            if (k.k !== "hat") pend.push({ at: k.t + s.pre / 1e3, v: k.v, x: org?.x ?? cx, y: org?.y ?? cy });
+            org = null;
+          }
+          if (!rev2.playing && t - lastIdle > 2.8) {
+            lastIdle = t;
+            pend.push({ at: -1, v: 0.5, x: cx, y: cy });
+          }
+          for (let i = pend.length; i--; ) {
+            const p = pend[i];
+            if (p.at > now) continue;
+            pend.splice(i, 1);
+            rings.push({ b: now, life: Math.max(0.7, s.decay * 1.05), x: p.x, y: p.y, v: p.v, a: 0.35 + s.wet / 100 * 1.1 });
+            for (let n = 0; n < 9 && parts.length < 240; n++) {
+              const an = Math.random() * 6.283, sp = R * (0.15 + Math.random() * 0.5);
+              parts.push({ x: p.x, y: p.y, vx: Math.cos(an) * sp, vy: Math.sin(an) * sp, b: now, life: Math.min(4, 0.6 + s.decay * 0.7) });
+            }
+          }
+          const echoes = Math.min(4, Math.ceil(T.er / 5));
+          for (let i = rings.length; i--; ) {
+            const r = rings[i], age = now - r.b;
+            if (age > r.life || age < 0) {
+              if (age > r.life) rings.splice(i, 1);
+              continue;
+            }
+            const k = age / r.life, maxR = R * (0.45 + Math.min(s.decay / 6, 1) * 0.55), rad = maxR * (1 - (1 - k) ** 2.2), al = r.a * Math.exp(-5 * k);
+            c.lineWidth = 6 + (1 - k) * 14 * r.v;
+            c.strokeStyle = `hsla(${hue + k * 40},90%,55%,${al * 0.25})`;
+            c.beginPath();
+            c.arc(r.x, r.y, rad, 0, 6.283);
+            c.stroke();
+            c.lineWidth = 1 + (1 - k) * 4 * r.v;
+            c.strokeStyle = `hsla(${hue + k * 40},95%,72%,${al})`;
+            c.beginPath();
+            c.arc(r.x, r.y, rad, 0, 6.283);
+            c.stroke();
+            for (let e = 1; e <= echoes; e++) {
+              c.lineWidth = 1;
+              c.strokeStyle = `hsla(${hue + 30},90%,75%,${al * 0.4})`;
+              c.beginPath();
+              c.arc(r.x, r.y, rad * (1 - e * 0.13), 0, 6.283);
+              c.stroke();
+            }
+          }
+          const f = rev2.freq, N = 72;
+          for (let i = 0; i < N; i++) {
+            const j = i < N / 2 ? i : N - 1 - i, v = rev2.an ? f[Math.floor((j / (N / 2)) ** 1.6 * 180) + 1] / 255 : 0.04 + 0.03 * Math.sin(t * 2 + j);
+            const a = i / N * 6.283 - 1.5708, r0 = R * 0.3, r1 = r0 + v * R * 0.4;
+            c.lineWidth = 2.5;
+            c.lineCap = "round";
+            c.strokeStyle = `hsla(${hue + j * 3.5},95%,${55 + v * 25}%,${0.35 + v * 0.65})`;
+            c.beginPath();
+            c.moveTo(cx + Math.cos(a) * r0, cy + Math.sin(a) * r0);
+            c.lineTo(cx + Math.cos(a) * r1, cy + Math.sin(a) * r1);
+            c.stroke();
+          }
+          for (let i = parts.length; i--; ) {
+            const p = parts[i], age = now - p.b;
+            if (age > p.life || age < 0) {
+              if (age > p.life) parts.splice(i, 1);
+              continue;
+            }
+            p.x += p.vx * dt;
+            p.y += p.vy * dt;
+            p.vx *= 0.985;
+            p.vy *= 0.985;
+            c.fillStyle = `hsla(${hue + 20},95%,75%,${(1 - age / p.life) ** 2})`;
+            c.fillRect(p.x - 1.5, p.y - 1.5, 3, 3);
+          }
+          pulse *= 0.9;
+          const o = R * (0.1 + meter.lo * 0.12 + pulse * 0.1), g = c.createRadialGradient(cx, cy, 0, cx, cy, o * 2.4);
+          g.addColorStop(0, `hsla(${hue},100%,92%,${0.55 + pulse * 0.4})`);
+          g.addColorStop(0.4, `hsla(${hue},95%,60%,.35)`);
+          g.addColorStop(1, "hsla(180,90%,50%,0)");
+          c.fillStyle = g;
+          c.beginPath();
+          c.arc(cx, cy, o * 2.4, 0, 6.283);
+          c.fill();
+        }
+      };
+    }
+    (function frame(ts) {
+      requestAnimationFrame(frame);
+      if (document.hidden) return;
+      rev2.analyse(meter);
+      bg(reduce ? 0 : ts / 1e3);
+      sc?.draw(ts / 1e3);
+    })(0);
+    return { mount(cv) {
+      sc?.stop();
+      sc = scope(cv);
+    }, unmount() {
+      sc?.stop();
+      sc = null;
+    } };
+  }
+
+  // ../../tmp/osbuild/prep2/reverb-masterclass/app.js
+  var $ = (s) => document.querySelector(s);
+  var buzz = (n = 8) => navigator.vibrate?.(n);
+  function h(tag, p, ...kids) {
+    const [name, ...cls] = tag.split("."), e = document.createElement(name || "div");
+    if (cls.length) e.className = cls.join(" ");
+    if (p && (p.nodeType || Array.isArray(p) || typeof p !== "object")) {
+      kids.unshift(p);
+      p = null;
+    }
+    for (const [k, v] of Object.entries(p || {})) {
+      if (v == null || v === false) continue;
+      if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+      else if (k === "html") e.innerHTML = v;
+      else e.setAttribute(k, v);
+    }
+    e.append(...kids.flat(3).filter((x) => x != null && x !== false));
+    return e;
+  }
+  var store = {
+    get(k, d) {
+      try {
+        return JSON.parse(localStorage.getItem(k)) ?? d;
+      } catch {
+        return d;
+      }
+    },
+    set(k, v) {
+      try {
+        localStorage.setItem(k, JSON.stringify(v));
+      } catch {
+      }
+    }
+  };
+  var K_PROG = "fo-reverb-progress-v1";
+  var K_QUIZ = "fo-reverb-quiz-best-v1";
+  var toast = (msg) => {
+    $(".toast")?.remove();
+    const t = h("div.toast", { role: "status" }, msg);
+    document.body.append(t);
+    setTimeout(() => t.remove(), 2200);
+  };
+  var rev = new Reverb();
+  var viz = startViz($("#bg"), rev);
+  var ui = { lesson: 0, picks: {}, answers: {} };
+  function learn() {
+    const done = new Set(store.get(K_PROG, [])), L = LESSONS[ui.lesson], pct = Math.round(done.size / LESSONS.length * 100), best = store.get(K_QUIZ, null);
+    const pick = ui.picks[L.id], redraw = () => draw();
+    const ring = h("div.ring", { html: `<svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15"/><circle class="f" cx="18" cy="18" r="15" pathLength="100" stroke-dasharray="${pct} 100"/></svg><b>${pct}%</b>` });
+    return h(
+      "div.stack",
+      h(
+        "section.card.progress",
+        ring,
+        h("div", h("strong", `${done.size} / ${LESSONS.length} lessons`), h("p.muted", best != null ? `Best quiz: ${best}/12` : "Finish lessons, then take the quiz (10/12 passes).")),
+        done.size === LESSONS.length && h("p.win", "Course complete. Now go make records.")
+      ),
+      h("nav.chips.scroll", { "aria-label": "Lessons" }, LESSONS.map((l, i) => h(`button.chip${i === ui.lesson ? ".on" : ""}${done.has(l.id) ? ".done" : ""}`, { onclick: () => {
+        ui.lesson = i;
+        buzz();
+        draw(true);
+      } }, l.title.replace(/^(\d+)\. /, "$1 \xB7 ")))),
+      h(
+        "article.card.lesson",
+        h("p.eyebrow", `${L.level} \xB7 ~${L.mins} min`),
+        h("h2", L.title.replace(/^\d+\. /, "")),
+        h("p.essence", L.essence),
+        L.body.map((p) => h("p", p)),
+        L.table && h("div.tablewrap", h("table", h("thead", h("tr", L.table.head.map((c) => h("th", c)))), h("tbody", L.table.rows.map((r) => h("tr", r.map((c) => h("td", c))))))),
+        L.keyPoints && [h("h3", "Key points"), h("ul.keys", L.keyPoints.map((k) => h("li", k)))],
+        L.callout && h("div.callout", h("strong", L.callout.title), h("p", L.callout.text)),
+        h("div.callout.try", h("strong", "Try it now"), h("p", L.tryIt)),
+        h(
+          "div.check",
+          h("strong", "Check yourself"),
+          h("p.q", L.check.q),
+          L.check.options.map((o, i) => h(`button.opt${pick == null ? "" : i === L.check.answer ? ".right" : i === pick ? ".wrong" : ".dim"}`, { onclick: () => {
+            ui.picks[L.id] = i;
+            buzz();
+            redraw();
+          } }, o)),
+          pick != null && h(`p.why${pick === L.check.answer ? ".ok" : ".bad"}`, (pick === L.check.answer ? "Correct. " : "Not quite. ") + L.check.why)
+        ),
+        h(
+          "div.navrow",
+          h("button.btn.ghost", { disabled: ui.lesson === 0, onclick: () => {
+            ui.lesson--;
+            draw(true);
+          } }, "\u2190 Prev"),
+          h("button.btn", { onclick: () => {
+            buzz(12);
+            const l = store.get(K_PROG, []);
+            store.set(K_PROG, l.includes(L.id) ? l.filter((x) => x !== L.id) : [...l, L.id]);
+            if (!l.includes(L.id)) toast("Lesson complete \u2713");
+            draw();
+          } }, done.has(L.id) ? "Mark incomplete" : "Mark complete"),
+          h("button.btn.ghost", { disabled: ui.lesson === LESSONS.length - 1, onclick: () => {
+            ui.lesson++;
+            draw(true);
+          } }, "Next \u2192")
+        )
+      )
+    );
+  }
+  function play() {
+    const s = rev.s, desc = h("p.muted.desc"), readout = h("div.readout");
+    const chips = {}, mk = (grp, id, label, on) => chips[grp + id] = h(`button.chip${on() ? ".on" : ""}`, { onclick: () => on(true) }, label);
+    const sync = () => {
+      for (const [k, b] of Object.entries(chips)) b.classList.toggle("on", k === "t" + s.type || k === "s" + s.src || k === "duck" && s.duck || k === "byp" && s.bypass);
+      desc.textContent = TYPES[s.type].note;
+      readout.replaceChildren(...[TYPES[s.type].n, `${s.decay.toFixed(1)} s`, `${Math.round(s.pre)} ms pre`, `${Math.round(s.wet)}% wet${s.duck ? " \xB7 ducked" : ""}${s.bypass ? " \xB7 BYPASS" : ""}`].map((t) => h("span", t)));
+      play2.textContent = rev.playing ? "\u25A0" : "\u25B6";
+      play2.classList.toggle("on", rev.playing);
+    };
+    const sliders = {};
+    const slider = (label, key, min, max, step, fmt) => {
+      const out = h("output", fmt(s[key])), paint = (i) => i.style.setProperty("--p", (i.value - min) / (max - min) * 100 + "%");
+      const inp = h("input", { type: "range", min, max, step, value: s[key], "aria-label": label, oninput: () => {
+        rev.set({ [key]: +inp.value });
+        out.textContent = fmt(+inp.value);
+        paint(inp);
+        sync();
+      } });
+      paint(inp);
+      sliders[key] = [inp, out, fmt, paint];
+      return h("label.slider", h("span", label), inp, out);
+    };
+    const play2 = h("button.fab", { "aria-label": "Play or stop", onclick: () => {
+      buzz(14);
+      if (rev.playing) rev.stop();
+      else rev.start();
+      sync();
+    } });
+    const typeChips = Object.entries(TYPES).map(([id, T]) => mk("t", id, T.n, (v) => {
+      if (v !== true) return s.type === id;
+      buzz();
+      const d = T.d;
+      rev.set({ type: id, decay: d });
+      const [inp, out, fmt, paint] = sliders.decay;
+      inp.value = d;
+      out.textContent = fmt(d);
+      paint(inp);
+      sync();
+    }));
+    const srcChips = [["melody", "Melody"], ["drums", "Drums"], ["pad", "Pad"]].map(([id, l]) => mk("s", id, l, (v) => {
+      if (v !== true) return s.src === id;
+      buzz();
+      rev.set({ src: id });
+      sync();
+    }));
+    const duck = mk("duck", "", "Ducking", (v) => {
+      if (v !== true) return s.duck;
+      buzz();
+      rev.set({ duck: !s.duck });
+      sync();
+    });
+    const byp = mk("byp", "", "Bypass", (v) => {
+      if (v !== true) return s.bypass;
+      buzz();
+      rev.set({ bypass: !s.bypass });
+      sync();
+    });
+    const node = h(
+      "div.stack",
+      h("section.card.scopecard", h("canvas.scope", { "aria-label": "Reverb visualizer. Tap to play a single hit." }), h("div.scopebar", readout, play2), h("p.hint", "Tap the visual for a single hit \xB7 dry flash first, then the wet ring after the pre-delay")),
+      h(
+        "section.card",
+        h("h3", "Type"),
+        h("div.chips.scroll", typeChips),
+        desc,
+        h("h3", "Source"),
+        h("div.chips", srcChips, duck, byp),
+        h(
+          "div.sliders",
+          slider("Decay", "decay", 0.2, 6, 0.1, (v) => v.toFixed(1) + " s"),
+          slider("Pre-delay", "pre", 0, 120, 1, (v) => Math.round(v) + " ms"),
+          slider("Wet level", "wet", 0, 60, 1, (v) => Math.round(v) + "%"),
+          slider("Damping (higher = darker)", "damp", 0, 1, 0.05, (v) => Math.round(v * 100) + "%"),
+          slider("Return high-pass", "hpf", 20, 500, 5, (v) => Math.round(v) + " Hz")
+        )
+      )
+    );
+    sync();
+    return node;
+  }
+  function quiz() {
+    let score = 0, n = 0;
+    const items = QUIZ.map((q, i) => {
+      const p = ui.answers[i];
+      if (p != null) {
+        n++;
+        if (p === q.answer) score++;
+      }
+      return h(
+        "section.card",
+        h("p.q", `${i + 1}. ${q.q}`),
+        q.options.map((o, oi) => h(`button.opt${p == null ? "" : oi === q.answer ? ".right" : oi === p ? ".wrong" : ".dim"}`, { onclick: () => {
+          ui.answers[i] = oi;
+          buzz();
+          draw();
+        } }, o)),
+        p != null && h(`p.why${p === q.answer ? ".ok" : ".bad"}`, (p === q.answer ? "Correct. " : `Answer: ${q.options[q.answer]}. `) + q.why)
+      );
+    });
+    if (n === QUIZ.length && score > store.get(K_QUIZ, -1)) store.set(K_QUIZ, score);
+    return h("div.stack", ...items, h(
+      "section.card.score",
+      h("strong", `${score} / ${QUIZ.length} correct`),
+      h("span.muted", `${n} answered`),
+      n === QUIZ.length && h("p", score >= 10 ? "Pass. You can choose a reverb under pressure." : "Below pass (10). Revisit the lessons you missed, then retry."),
+      h("button.btn.ghost", { onclick: () => {
+        ui.answers = {};
+        draw();
+      } }, "Reset quiz")
+    ));
+  }
+  var cheat = () => h(
+    "div.stack",
+    h("p.muted", "Starting points get you 80% there in 30 seconds. High-pass every return at 150\u2013250 Hz (drums 200\u2013300)."),
+    h("div.cards", CHEATSHEET.map((c) => h("section.card", h("h3", c.title), h("dl", c.rows.map(([k, v]) => h("div", h("dt", k), h("dd", v)))))))
+  );
+  function ref() {
+    return h(
+      "div.stack",
+      h("section.card", h("h3", "Glossary"), h("dl.gloss", GLOSSARY.map(([t, d]) => h("div", h("dt", t), h("dd", d))))),
+      h(
+        "section.card",
+        h("h3", "Tempo maths"),
+        h("div.tablewrap", h(
+          "table",
+          h("thead", h("tr", ["BPM", "16th", "Dotted 8th", "1 beat"].map((c) => h("th", c)))),
+          h("tbody", [90, 100, 120, 140, 160].map((b) => {
+            const m = 6e4 / b;
+            return h("tr", [b, Math.round(m / 4) + " ms", Math.round(m * 0.75) + " ms", Math.round(m) + " ms"].map((c) => h("td", String(c))));
+          }))
+        )),
+        h("p.muted", "Dotted-8th or 16th pre-delay makes the tail groove. Halve the decay when tails audibly stack.")
+      ),
+      h(
+        "section.card",
+        h("h3", "The 10 mistakes behind 90% of bad reverb"),
+        h("ol.keys", MISTAKES.map((m) => h("li", m))),
+        h("div.callout", h("strong", "60-second pre-flight"), h("p", "1) Name the room. 2) Decay fits tempo? 3) Pre-delay protects words? 4) Return HPF on? 5) Level set in the full mix? 6) Bypass test passed?"))
+      )
+    );
+  }
+  var ROUTES = [
+    ["learn", "Learn", "Reverb, start to finish", "12 lessons. Work top to bottom once, then use the Cheat Sheet and Playground on every mix.", learn, "M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h10"],
+    ["play", "Play", "Hear every type", "Real convolution reverb, generated live. Change the type, then break the settings on purpose.", play, "M13 3L5 14h6l-1 7 8-11h-6z"],
+    ["quiz", "Quiz", "Can you choose?", "12 scenario questions. Decisions, not definitions. 10/12 to pass.", quiz, "M5 12.5l4.5 4.5L19 7.5"],
+    ["cheat", "Cheat", "Cheat sheet", "Starting points, not rules. Get close, then listen in context.", cheat, "M6 4h9l4 4v12H6zM14 4v5h5M9 13h6M9 17h4"],
+    ["ref", "Ref", "Reference", "Glossary and the mistakes that cover 90% of bad reverb.", ref, "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4"]
+  ];
+  $("#nav").replaceChildren(...ROUTES.map(([id, label, , , , d]) => h("a", { href: `#/${id}`, "data-id": id, onclick: () => buzz(6) }, h("span.pill", { html: `<svg viewBox="0 0 24 24"><path d="${d}"/></svg>` }), h("span", label))));
+  var cur = "";
+  function draw(top) {
+    const id = location.hash.slice(2), R = ROUTES.find((r) => r[0] === id) || ROUTES[0], y = scrollY;
+    if (cur === "play" && R[0] !== "play") {
+      rev.stop();
+      viz.unmount();
+    }
+    const first = cur !== R[0];
+    cur = R[0];
+    $("#view").replaceChildren(h("header.hero", h("p.eyebrow", "Frequency Oasis"), h("h1", R[2]), h("p.tagline", R[3])), R[4]());
+    document.querySelectorAll("#nav a").forEach((a) => a.toggleAttribute("aria-current", a.dataset.id === R[0]));
+    if (R[0] === "play" && first) requestAnimationFrame(() => viz.mount($("canvas.scope")));
+    scrollTo(0, first || top ? 0 : y);
+    $(".chip.on")?.scrollIntoView({ inline: "center", block: "nearest" });
+  }
+  addEventListener("hashchange", () => draw());
+  draw();
+  var ip;
+  addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    ip = e;
+    $("#install").hidden = false;
+  });
+  $("#install").onclick = async () => {
+    if (!ip) return;
+    ip.prompt();
+    await ip.userChoice;
+    ip = null;
+    $("#install").hidden = true;
+  };
+  addEventListener("appinstalled", () => {
+    $("#install").hidden = true;
+    toast("Installed");
+  });
+  if ("serviceWorker" in navigator) {
+    addEventListener("load", () => navigator.serviceWorker.register("sw.js").then((reg) => {
+      reg.addEventListener("updatefound", () => reg.installing?.addEventListener("statechange", function() {
+        if (this.state === "installed" && navigator.serviceWorker.controller) toast("Updated \u2014 reopen for the latest");
+      }));
+    }).catch(() => {
+    }));
+  }
+  $("#splash")?.classList.add("gone");
+  setTimeout(() => $("#splash")?.remove(), 500);
+})();
+</script></body>
+</html>

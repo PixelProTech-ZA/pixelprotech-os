@@ -1243,12 +1243,246 @@ const REPOS=[
 "note": "",
 "mode": "capsule",
 "org": "frequencyoasis"
+},
+{
+"id": "app-fo-home",
+"repo": "Frequency-Oasis",
+"name": "Frequency Oasis",
+"cat": "Audio",
+"w": 1100,
+"h": 720,
+"file": "app-fo-home.html",
+"desc": "The Frequency Oasis catalogue: audio tools and sample packs by Smokey Eye Beats.",
+"note": "",
+"mode": "capsule",
+"org": "frequencyoasis"
+},
+{
+"id": "app-delay-masterclass",
+"repo": "Delay-Master-Class",
+"name": "Delay Masterclass",
+"cat": "Audio",
+"w": 1000,
+"h": 700,
+"file": "app-delay-masterclass.html",
+"desc": "Every delay type and parameter, with a live echo playground.",
+"note": "",
+"mode": "capsule",
+"org": "frequencyoasis"
+},
+{
+"id": "app-eq-masterclass",
+"repo": "Eq-World",
+"name": "EQ Masterclass",
+"cat": "Audio",
+"w": 1000,
+"h": 700,
+"file": "app-eq-masterclass.html",
+"desc": "Every kind of EQ and parameter, with a live equaliser playground.",
+"note": "",
+"mode": "capsule",
+"org": "frequencyoasis"
+},
+{
+"id": "app-reverb-masterclass",
+"repo": "Frequency-Oasis-Reverb-Masterclass",
+"name": "Reverb Masterclass",
+"cat": "Audio",
+"w": 1000,
+"h": 700,
+"file": "app-reverb-masterclass.html",
+"desc": "Every reverb type and parameter, with a live audio playground.",
+"note": "",
+"mode": "capsule",
+"org": "frequencyoasis"
+},
+{
+"id": "app-stereo-imaging",
+"repo": "Frequency-OasisStereo-Imaging-Metering",
+"name": "Stereo Imaging & Metering",
+"cat": "Audio",
+"w": 960,
+"h": 700,
+"file": "app-stereo-imaging.html",
+"desc": "Stereo imaging, vectorscope and metering.",
+"note": "",
+"mode": "capsule",
+"org": "frequencyoasis"
+},
+{
+"id": "app-peakguard",
+"repo": "PeakGuard-FREQUENCY-OASIS",
+"name": "PeakGuard",
+"cat": "Audio",
+"w": 960,
+"h": 700,
+"file": "app-peakguard.html",
+"desc": "Look-ahead limiting and peak control. Your audio stays on your device.",
+"note": "",
+"mode": "capsule",
+"org": "frequencyoasis"
+},
+{
+"id": "app-oasis-compressor",
+"repo": "The-Oasis-Compressor",
+"name": "The Oasis Compressor",
+"cat": "Learn",
+"w": 1040,
+"h": 720,
+"file": "app-oasis-compressor.html",
+"desc": "A ten-chapter compression course built around a working DSP engine.",
+"note": "",
+"mode": "capsule",
+"org": "frequencyoasis"
+},
+{
+"id": "app-admission-card",
+"repo": "Admission-Card",
+"name": "Admission Card",
+"cat": "Audio",
+"w": 520,
+"h": 760,
+"file": "app-admission-card.html",
+"desc": "Drop in a track and get a moving X-ray card of it, measured on your device.",
+"note": "",
+"mode": "capsule",
+"org": "AudioHospital"
+},
+{
+"id": "app-live-lyrics",
+"repo": "Hear-it.-Write-it.-In-time.",
+"name": "Live Lyrics",
+"cat": "Audio",
+"w": 520,
+"h": 760,
+"file": "app-live-lyrics.html",
+"desc": "Upload a song and get the lyrics, synced to playback.",
+"note": "First run of the on-device engine downloads its model, so it needs internet once.",
+"mode": "capsule",
+"org": "AudioHospital"
+},
+{
+"id": "app-lyricforge",
+"repo": "LYRICFORGE-by-Audio-Hospital",
+"name": "LYRICFORGE",
+"cat": "Audio",
+"w": 980,
+"h": 720,
+"file": "app-lyricforge.html",
+"desc": "AI-assisted songwriting instrument.",
+"note": "AI writing and sign-in need internet and the LyricForge server.",
+"mode": "capsule",
+"org": "AudioHospital"
+},
+{
+"id": "app-institution",
+"repo": "-PixelProTech-Institution",
+"name": "PixelProTech Institution",
+"cat": "Learn",
+"w": 980,
+"h": 720,
+"file": "app-institution.html",
+"desc": "Computer literacy, tests, an AI educator and verifiable certificates.",
+"note": "Needs internet for its server features.",
+"mode": "capsule",
+"org": "PixelProTech-ZA"
+},
+{
+"id": "app-pixora",
+"repo": "PIXORA-STUDIO",
+"name": "PIXORA",
+"cat": "Media",
+"w": 980,
+"h": 720,
+"file": "app-pixora.html",
+"desc": "Upload a photo, describe the change, and AI transforms it.",
+"note": "Needs internet and the PIXORA server.",
+"mode": "capsule",
+"org": "PixelProTech-ZA"
+},
+{
+"id": "app-yap-book",
+"repo": "Yap-Book",
+"name": "YapBook",
+"cat": "Learn",
+"w": 900,
+"h": 720,
+"file": "app-yap-book.html",
+"desc": "Turns PDFs, documents and text into listening.",
+"note": "Device voices work offline; cloud voices need internet and your own key.",
+"mode": "capsule",
+"org": "PixelProTech-ZA"
+},
+{
+"id": "app-vybora",
+"repo": "-VYBORA",
+"name": "VYBORA",
+"cat": "Life",
+"w": 520,
+"h": 760,
+"file": "",
+"desc": "Adults-only AI social and confidence wingman.",
+"note": "NEEDS ITS OWN SERVER",
+"mode": "server",
+"org": "PixelProTech-ZA"
+},
+{
+"id": "app-daywire",
+"repo": "247-daywire",
+"name": "247 DAYWIRE",
+"cat": "Internet",
+"w": 1000,
+"h": 700,
+"file": "",
+"desc": "News network where every story links to its original publisher.",
+"note": "NEEDS ITS OWN SERVER",
+"mode": "server",
+"org": "PixelProTech-ZA"
+},
+{
+"id": "app-workflow-studio",
+"repo": "PixelProTech-Solutions-Workflow-Studio",
+"name": "Workflow Studio",
+"cat": "Office",
+"w": 1000,
+"h": 700,
+"file": "",
+"desc": "Workflow builder and runner with approval steps.",
+"note": "NEEDS ITS OWN SERVER",
+"mode": "server",
+"org": "PixelProTech-ZA"
+},
+{
+"id": "app-problem-solver",
+"repo": "PX-PixelProTech-Technical-Problem-Solver",
+"name": "Technical Problem Solver",
+"cat": "Field Tech",
+"w": 900,
+"h": 700,
+"file": "",
+"desc": "Structured field diagnostics with recorded evidence.",
+"note": "NEEDS ITS OWN SERVER",
+"mode": "server",
+"org": "PixelProTech-ZA"
+},
+{
+"id": "app-sonic-forge",
+"repo": "Audio-Hospital-Sonic-Forge",
+"name": "Sonic Forge",
+"cat": "Audio",
+"w": 1100,
+"h": 720,
+"file": "",
+"desc": "Stem surgery workstation for AI-generated instrumentals.",
+"note": "NEEDS ITS OWN SERVER",
+"mode": "server",
+"org": "AudioHospital"
 }
 ];
 
 /* ---- one hand-drawn pictogram per app (same stroke language as the OS icons); seeded generative mark only as fallback for future repos ---- */
 function seed(str){let h=2166136261>>>0;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)>>>0;}return()=>{h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;return h/4294967296;};}
-const PICTO={"app-pixel-contacts": "<circle cx=\"12\" cy=\"9\" r=\"3.2\"/><path d=\"M5.500 19.500c.8-3.600 3.400-5.200 6.500-5.200s5.700 1.600 6.500 5.200\"/><path d=\"M3.500 8v3M3.500 13v3\"/>", "app-pixel-files": "<path d=\"M3.500 7.500a2 2 0 0 1 2-2h4l2 2.500h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z\"/><path d=\"M8 13.500h8\"/>", "app-pixel-gallery": "<rect x=\"6.500\" y=\"3.500\" width=\"14\" height=\"12\" rx=\"2\"/><path d=\"M3.500 8v10a2 2 0 0 0 2 2h10M9.500 12l2.200-2.500 2.300 2.300 1.500-1.500 2 2\"/>", "app-pixelprotech-dictionary": "<path d=\"M5 4.500h11a2.500 2.500 0 0 1 2.500 2.500v13H7.500A2.500 2.500 0 0 1 5 17.500z\"/><path d=\"M5 17.500A2.500 2.500 0 0 1 7.500 15h11M9.500 8.500l1.800 4.500 1.800-4.500M10 11.300h2.600\"/>", "app-ugubhela-simon": "<circle cx=\"12\" cy=\"12\" r=\"8.500\"/><path d=\"M13 6.500l-4 6h3.500l-1 5 4-6H12z\"/>", "app-midi-dna": "<path d=\"M7 3.500c0 5 10 6 10 8.500s-10 3.500-10 8.500M17 3.500c0 5-10 6-10 8.500s10 3.500 10 8.500M9 6.500h6M9 17.500h6\"/>", "app-callguard": "<path d=\"M12 3.5l7.5 3v5c0 4.5-3 7.5-7.5 9-4.500-1.500-7.500-4.500-7.500-9v-5z\"/><path d=\"M9 11.500l2.200 2.200 4-4.200\"/>", "app-jimmy": "<path d=\"M7 3.500h7.500L19 8v12.500H7z\"/><path d=\"M14.500 3.500V8H19M10 12h6M10 15.500h4\"/>", "app-recovery-navigator": "<circle cx=\"12\" cy=\"12\" r=\"8.500\"/><path d=\"M15.500 8.500l-2 5-5 2 2-5z\"/>", "app-signalforge": "<path d=\"M3 17h3l3-10 4 12 3-8 2 6h3\"/>", "app-pixelith": "<rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M4 16l4.500-4.500 4 4 3-3 4.500 4.500\"/><path d=\"M15.500 6.500v4M13.500 8.500h4\"/>", "app-chalk-giggles": "<rect x=\"3.500\" y=\"4.500\" width=\"17\" height=\"12\" rx=\"1.500\"/><path d=\"M7 9h6M7 12.500h9M9 20.500l3-4 3 4\"/>", "app-doctor-orison": "<path d=\"M5 4.500h12a2 2 0 0 1 2 2v13H7a2 2 0 0 1-2-2z\"/><path d=\"M12 8v7M9.500 10.500h5\"/>", "app-bro-what": "<path d=\"M4 5.500h16v11H11l-5 4v-4H4z\"/><path d=\"M10 9.500a2 2 0 1 1 2.800 1.800c-.6.300-.8.700-.8 1.200M12 14.500h.01\"/>", "app-mom-sindy": "<path d=\"M7 14a4 4 0 1 1 1.500-7.700 4 4 0 0 1 7 0A4 4 0 1 1 17 14v6H7z\"/><path d=\"M7 17h10\"/>", "app-bulk-email": "<rect x=\"3.5\" y=\"7\" width=\"17\" height=\"12\" rx=\"2\"/><path d=\"M4 8.5l8 6 8-6M7 4h10\"/>", "app-on-site-bios": "<rect x=\"7\" y=\"7\" width=\"10\" height=\"10\" rx=\"1.5\"/><path d=\"M10 3.5v3.5M14 3.5v3.5M10 17v3.5M14 17v3.5M3.5 10H7M3.5 14H7M17 10h3.5M17 14h3.5\"/>", "app-onyx": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"14\" rx=\"2\"/><path d=\"M3.5 9h17M7 7h.01M10 7h.01\"/><path d=\"M9 15.5l2-3 2 2 2-3\"/>", "app-pixel-calendar": "<rect x=\"4\" y=\"5.5\" width=\"16\" height=\"14.5\" rx=\"2\"/><path d=\"M4 10h16M8.5 3.5v4M15.5 3.5v4M8 14h2M12 14h2M16 14h.01\"/>", "app-office-hr": "<circle cx=\"9\" cy=\"9\" r=\"3\"/><path d=\"M3.5 19c.5-3.5 3-5 5.5-5s5 1.5 5.5 5\"/><circle cx=\"17\" cy=\"8\" r=\"2.2\"/><path d=\"M16 13.2c2.6-.2 4.2 1.4 4.5 4.3\"/>", "app-warehouse-pro": "<path d=\"M12 3.5l8 4v9l-8 4-8-4v-9z\"/><path d=\"M4 7.5l8 4 8-4M12 11.5v9\"/>", "app-pixel-weather": "<path d=\"M7 18.5h9.5a3.7 3.7 0 0 0 .4-7.4A5 5 0 0 0 7.3 10 4.2 4.2 0 0 0 7 18.5z\"/><path d=\"M17.5 4.5l-.7 1.2M21 8.5l-1.3.4M13.5 3.6l.2 1.3\"/>", "app-mobile-academy": "<rect x=\"7\" y=\"3\" width=\"10\" height=\"18\" rx=\"2\"/><path d=\"M10 7.5l2-1 2 1-2 1zM10.6 9.2v1.3c.4.4 2.4.4 2.8 0V9.2M11 18h2\"/>", "app-community-radar": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><circle cx=\"12\" cy=\"12\" r=\"4.5\"/><path d=\"M12 12l5.5-5.5\"/><circle cx=\"12\" cy=\"12\" r=\"1\" fill=\"currentColor\"/>", "app-invoice-pro": "<path d=\"M6 3.5h12v17l-2.5-1.7-1.8 1.7-1.7-1.7-1.8 1.7-1.7-1.7L6 20.5z\"/><path d=\"M9 8h6M9 11.5h6M9 15h3\"/>", "app-pixel-link": "<path d=\"M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1\"/><path d=\"M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1\"/>", "app-wake-os": "<path d=\"M12 3.5v8\"/><path d=\"M7 6.5a8 8 0 1 0 10 0\"/>", "app-smart-storage": "<ellipse cx=\"12\" cy=\"6\" rx=\"7.5\" ry=\"2.8\"/><path d=\"M4.5 6v6c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8V6M4.5 12v6c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-6\"/>", "app-pixelview-pro": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"14\" rx=\"2\"/><circle cx=\"9\" cy=\"10\" r=\"1.6\"/><path d=\"M4 17l5-4.5 4 3.5 3-2.5 4 3.5\"/>", "app-technician-command": "<path d=\"M20 7.5a4.5 4.5 0 0 1-6 4.2L7 18.7A2 2 0 0 1 4.2 16l7-7A4.5 4.5 0 0 1 16.5 3l-2.8 2.8 1.5 1.5z\"/>", "app-pixel-vault": "<rect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"15\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"3.5\"/><path d=\"M12 8.5v1.2M12 14.3v1.2M8.5 12h1.2M14.3 12h1.2M7 19.5v1.5M17 19.5v1.5\"/>", "app-free-tv": "<rect x=\"3.5\" y=\"6.5\" width=\"17\" height=\"12\" rx=\"2\"/><path d=\"M8.5 3.5l3.5 3 3.5-3M9.5 21h5\"/>", "app-academy": "<path d=\"M2.5 9.5L12 5l9.5 4.5L12 14z\"/><path d=\"M6.5 11.8v4.2c0 1.2 2.5 2.5 5.5 2.5s5.5-1.3 5.5-2.5v-4.2M21.5 9.5v5\"/>", "app-cert-forge": "<rect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"12\" rx=\"1.8\"/><path d=\"M7.5 9h9M7.5 12h5\"/><circle cx=\"16\" cy=\"17.5\" r=\"2.3\"/><path d=\"M14.8 19.5l-.8 2 2-1 2 1-.8-2\"/>", "app-cv-builder": "<path d=\"M7 3.5h7.5L19 8v12.5H7z\"/><path d=\"M14.5 3.5V8H19\"/><circle cx=\"12\" cy=\"12.2\" r=\"1.7\"/><path d=\"M9 17.5c.3-1.8 1.5-2.7 3-2.7s2.7.9 3 2.7\"/>", "app-diagnostic": "<path d=\"M3 12h4l2-5 4 10 2-5h6\"/>", "app-remote-assistant": "<path d=\"M4.5 14v-2a7.5 7.5 0 0 1 15 0v2\"/><rect x=\"3.5\" y=\"13.5\" width=\"3.5\" height=\"5.5\" rx=\"1.2\"/><rect x=\"17\" y=\"13.5\" width=\"3.5\" height=\"5.5\" rx=\"1.2\"/><path d=\"M18.5 19c0 1.5-2 2-5 2\"/>", "app-technician-os": "<rect x=\"3.5\" y=\"8\" width=\"17\" height=\"11\" rx=\"2\"/><path d=\"M9 8V6a1.5 1.5 0 0 1 1.500-1.5h3A1.500 1.500 0 0 1 15 6v2M3.500 13h17M11 13v2h2v-2\"/>", "app-html-workspace": "<path d=\"M8.5 7.5L4 12l4.5 4.5M15.5 7.5L20 12l-4.5 4.5M13.5 5l-3 14\"/>", "app-pixel-code": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"14\" rx=\"2\"/><path d=\"M7.5 10l3 2.5-3 2.5M12.5 15h4\"/>", "app-pixel-diagnose": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6\"/><path d=\"M15 15l5 5M7.5 10.5h1.8l1-2 1.4 4 .9-2h1\"/>", "app-html-learning": "<path d=\"M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5v13c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5z\"/><path d=\"M12 6v13.5\"/>", "app-pixel-rescue": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><circle cx=\"12\" cy=\"12\" r=\"3.6\"/><path d=\"M6 6l3.5 3.5M18 6l-3.5 3.5M6 18l3.5-3.5M18 18l-3.5-3.5\"/>", "app-pixel-wifi": "<path d=\"M3.5 9.5a12 12 0 0 1 17 0M6.5 12.8a7.7 7.7 0 0 1 11 0M9.4 16a3.5 3.5 0 0 1 5.2 0\"/><circle cx=\"12\" cy=\"19\" r=\"1\" fill=\"currentColor\"/>", "app-pixel-office": "<rect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"11\" rx=\"2\"/><path d=\"M9 20h6M12 15.5V20M7 9h6M7 12h10\"/>", "app-globe-cameras": "<circle cx=\"11\" cy=\"11\" r=\"7.5\"/><path d=\"M3.5 11h15M11 3.5c2.600 2.700 2.600 12.300 0 15M11 3.5c-2.600 2.700-2.600 12.300 0 15\"/><circle cx=\"17.500\" cy=\"17.500\" r=\"2.700\"/>", "app-drive-manager": "<rect x=\"9\" y=\"3.5\" width=\"6\" height=\"7\" rx=\"1\"/><path d=\"M10.800 6.500h.01M13.200 6.500h.01\"/><rect x=\"7\" y=\"10.500\" width=\"10\" height=\"10\" rx=\"2\"/>", "app-freetv-android": "<rect x=\"7\" y=\"3\" width=\"10\" height=\"18\" rx=\"2\"/><path d=\"M10 8.500l5 3.500-5 3.500z\"/>"};
+const PICTO={"app-fo-home": "<path d=\"M3.5 17c3-2 5-2 8.5 0s5.5 2 8.5 0M3.5 20.5c3-2 5-2 8.5 0s5.500 2 8.5 0\"/><path d=\"M12 14V3.500M8.500 14v-5M15.500 14V7M5 14v-2M19 14v-3\"/>", "app-delay-masterclass": "<circle cx=\"6\" cy=\"12\" r=\"3\"/><path d=\"M11 7a7 7 0 0 1 0 10M14.500 5a11 11 0 0 1 0 14\" /><path d=\"M18.500 9.500v5\" stroke-dasharray=\"1 2\"/>", "app-eq-masterclass": "<path d=\"M3.500 14c3 0 3.500-8 6-8s2.500 11 5.500 11 2.500-6 5.500-6\"/><circle cx=\"9.500\" cy=\"6\" r=\"1.500\"/><circle cx=\"15\" cy=\"17\" r=\"1.500\"/>", "app-reverb-masterclass": "<path d=\"M4 20V9l8-5.500L20 9v11\"/><path d=\"M8 20a4 4 0 0 1 8 0M6 20a6 6 0 0 1 12 0\"/><circle cx=\"12\" cy=\"20\" r=\"1\"/>", "app-stereo-imaging": "<path d=\"M12 3.500L20.500 12 12 20.500 3.500 12z\"/><path d=\"M9 14c1-6 3 2 6-4\" />", "app-peakguard": "<path d=\"M3.500 7h17\"/><path d=\"M3.500 19l3-6 2 3 3.500-9 3.500 9 2-3 3 6\"/><path d=\"M10.500 4.500h3\"/>", "app-oasis-compressor": "<path d=\"M4 4l5 5M9 5.500V9H5.500M20 20l-5-5M15 18.500V15h3.500\"/><path d=\"M4 20l8-8 8-3\"/>", "app-admission-card": "<rect x=\"5\" y=\"3.500\" width=\"14\" height=\"17\" rx=\"2\"/><path d=\"M12 7v10M12 9c-4 0-4 2-4 3M12 9c4 0 4 2 4 3M12 12c-3 0-3 2-3 3M12 12c3 0 3 2 3 3\"/>", "app-live-lyrics": "<path d=\"M5 6h9M5 10h6M5 14h4\"/><circle cx=\"15\" cy=\"18\" r=\"2.500\"/><path d=\"M17.500 18V7l3 2\"/>", "app-lyricforge": "<path d=\"M5 20l9-9M11.500 6.500l6 6 3-3-6-6z\"/><path d=\"M6 5v3M4.500 6.500h3M18 17v3M16.500 18.500h3\"/>", "app-institution": "<path d=\"M3.500 9L12 4.500 20.500 9 12 13.500z\"/><path d=\"M7 11v5c3 2.500 7 2.500 10 0v-5M20.500 9v6\"/>", "app-pixora": "<circle cx=\"12\" cy=\"12\" r=\"8.500\"/><path d=\"M12 3.500l3 8.500M20.500 12l-8.500 3M12 20.500L9 12M3.500 12L12 9\"/>", "app-yap-book": "<path d=\"M3.500 5.500c3-1.500 6-1 8.500 1v13c-2.500-2-5.500-2.500-8.500-1zM12 6.500c2.500-2 5.500-2.500 8.500-1v5\"/><path d=\"M15 14v4M17.500 12.500v7M20 14.500v3\"/>", "app-vybora": "<path d=\"M4 5.500h16v11h-8l-5 4v-4H4z\"/><path d=\"M8 11l2.500 2.500L16 8.500\"/>", "app-daywire": "<circle cx=\"12\" cy=\"12\" r=\"8.500\"/><path d=\"M12 7v5l3.500 2\"/><path d=\"M3.500 12h3M17.500 12h3\"/>", "app-workflow-studio": "<rect x=\"3.500\" y=\"4\" width=\"6\" height=\"5\" rx=\"1\"/><rect x=\"14.500\" y=\"15\" width=\"6\" height=\"5\" rx=\"1\"/><path d=\"M9.500 6.500H14a3 3 0 0 1 3 3V15M14.500 12.500L17 15l2.500-2.500\"/>", "app-problem-solver": "<circle cx=\"10\" cy=\"10\" r=\"6\"/><path d=\"M14.500 14.500l6 6M7.500 10l2 2 3.500-4\"/>", "app-sonic-forge": "<path d=\"M5 14h14l-2 4H7zM9 18v2.500h6V18\"/><path d=\"M8 10l4-6.500 1.500 4L16 6l-1 5\"/>", "app-pixel-contacts": "<circle cx=\"12\" cy=\"9\" r=\"3.2\"/><path d=\"M5.500 19.500c.8-3.600 3.400-5.200 6.500-5.200s5.700 1.600 6.500 5.200\"/><path d=\"M3.500 8v3M3.500 13v3\"/>", "app-pixel-files": "<path d=\"M3.500 7.500a2 2 0 0 1 2-2h4l2 2.500h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z\"/><path d=\"M8 13.500h8\"/>", "app-pixel-gallery": "<rect x=\"6.500\" y=\"3.500\" width=\"14\" height=\"12\" rx=\"2\"/><path d=\"M3.500 8v10a2 2 0 0 0 2 2h10M9.500 12l2.200-2.500 2.300 2.300 1.500-1.500 2 2\"/>", "app-pixelprotech-dictionary": "<path d=\"M5 4.500h11a2.500 2.500 0 0 1 2.500 2.500v13H7.500A2.500 2.500 0 0 1 5 17.500z\"/><path d=\"M5 17.500A2.500 2.500 0 0 1 7.500 15h11M9.500 8.500l1.800 4.500 1.800-4.500M10 11.300h2.600\"/>", "app-ugubhela-simon": "<circle cx=\"12\" cy=\"12\" r=\"8.500\"/><path d=\"M13 6.500l-4 6h3.500l-1 5 4-6H12z\"/>", "app-midi-dna": "<path d=\"M7 3.500c0 5 10 6 10 8.500s-10 3.500-10 8.500M17 3.500c0 5-10 6-10 8.500s10 3.500 10 8.500M9 6.500h6M9 17.500h6\"/>", "app-callguard": "<path d=\"M12 3.5l7.5 3v5c0 4.5-3 7.5-7.5 9-4.500-1.500-7.500-4.500-7.500-9v-5z\"/><path d=\"M9 11.500l2.200 2.200 4-4.200\"/>", "app-jimmy": "<path d=\"M7 3.500h7.500L19 8v12.500H7z\"/><path d=\"M14.500 3.500V8H19M10 12h6M10 15.500h4\"/>", "app-recovery-navigator": "<circle cx=\"12\" cy=\"12\" r=\"8.500\"/><path d=\"M15.500 8.500l-2 5-5 2 2-5z\"/>", "app-signalforge": "<path d=\"M3 17h3l3-10 4 12 3-8 2 6h3\"/>", "app-pixelith": "<rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M4 16l4.500-4.500 4 4 3-3 4.500 4.500\"/><path d=\"M15.500 6.500v4M13.500 8.500h4\"/>", "app-chalk-giggles": "<rect x=\"3.500\" y=\"4.500\" width=\"17\" height=\"12\" rx=\"1.500\"/><path d=\"M7 9h6M7 12.500h9M9 20.500l3-4 3 4\"/>", "app-doctor-orison": "<path d=\"M5 4.500h12a2 2 0 0 1 2 2v13H7a2 2 0 0 1-2-2z\"/><path d=\"M12 8v7M9.500 10.500h5\"/>", "app-bro-what": "<path d=\"M4 5.500h16v11H11l-5 4v-4H4z\"/><path d=\"M10 9.500a2 2 0 1 1 2.800 1.800c-.6.300-.8.700-.8 1.200M12 14.500h.01\"/>", "app-mom-sindy": "<path d=\"M7 14a4 4 0 1 1 1.500-7.700 4 4 0 0 1 7 0A4 4 0 1 1 17 14v6H7z\"/><path d=\"M7 17h10\"/>", "app-bulk-email": "<rect x=\"3.5\" y=\"7\" width=\"17\" height=\"12\" rx=\"2\"/><path d=\"M4 8.5l8 6 8-6M7 4h10\"/>", "app-on-site-bios": "<rect x=\"7\" y=\"7\" width=\"10\" height=\"10\" rx=\"1.5\"/><path d=\"M10 3.5v3.5M14 3.5v3.5M10 17v3.5M14 17v3.5M3.5 10H7M3.5 14H7M17 10h3.5M17 14h3.5\"/>", "app-onyx": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"14\" rx=\"2\"/><path d=\"M3.5 9h17M7 7h.01M10 7h.01\"/><path d=\"M9 15.5l2-3 2 2 2-3\"/>", "app-pixel-calendar": "<rect x=\"4\" y=\"5.5\" width=\"16\" height=\"14.5\" rx=\"2\"/><path d=\"M4 10h16M8.5 3.5v4M15.5 3.5v4M8 14h2M12 14h2M16 14h.01\"/>", "app-office-hr": "<circle cx=\"9\" cy=\"9\" r=\"3\"/><path d=\"M3.5 19c.5-3.5 3-5 5.5-5s5 1.5 5.5 5\"/><circle cx=\"17\" cy=\"8\" r=\"2.2\"/><path d=\"M16 13.2c2.6-.2 4.2 1.4 4.5 4.3\"/>", "app-warehouse-pro": "<path d=\"M12 3.5l8 4v9l-8 4-8-4v-9z\"/><path d=\"M4 7.5l8 4 8-4M12 11.5v9\"/>", "app-pixel-weather": "<path d=\"M7 18.5h9.5a3.7 3.7 0 0 0 .4-7.4A5 5 0 0 0 7.3 10 4.2 4.2 0 0 0 7 18.5z\"/><path d=\"M17.5 4.5l-.7 1.2M21 8.5l-1.3.4M13.5 3.6l.2 1.3\"/>", "app-mobile-academy": "<rect x=\"7\" y=\"3\" width=\"10\" height=\"18\" rx=\"2\"/><path d=\"M10 7.5l2-1 2 1-2 1zM10.6 9.2v1.3c.4.4 2.4.4 2.8 0V9.2M11 18h2\"/>", "app-community-radar": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><circle cx=\"12\" cy=\"12\" r=\"4.5\"/><path d=\"M12 12l5.5-5.5\"/><circle cx=\"12\" cy=\"12\" r=\"1\" fill=\"currentColor\"/>", "app-invoice-pro": "<path d=\"M6 3.5h12v17l-2.5-1.7-1.8 1.7-1.7-1.7-1.8 1.7-1.7-1.7L6 20.5z\"/><path d=\"M9 8h6M9 11.5h6M9 15h3\"/>", "app-pixel-link": "<path d=\"M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1\"/><path d=\"M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1\"/>", "app-wake-os": "<path d=\"M12 3.5v8\"/><path d=\"M7 6.5a8 8 0 1 0 10 0\"/>", "app-smart-storage": "<ellipse cx=\"12\" cy=\"6\" rx=\"7.5\" ry=\"2.8\"/><path d=\"M4.5 6v6c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8V6M4.5 12v6c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-6\"/>", "app-pixelview-pro": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"14\" rx=\"2\"/><circle cx=\"9\" cy=\"10\" r=\"1.6\"/><path d=\"M4 17l5-4.5 4 3.5 3-2.5 4 3.5\"/>", "app-technician-command": "<path d=\"M20 7.5a4.5 4.5 0 0 1-6 4.2L7 18.7A2 2 0 0 1 4.2 16l7-7A4.5 4.5 0 0 1 16.5 3l-2.8 2.8 1.5 1.5z\"/>", "app-pixel-vault": "<rect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"15\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"3.5\"/><path d=\"M12 8.5v1.2M12 14.3v1.2M8.5 12h1.2M14.3 12h1.2M7 19.5v1.5M17 19.5v1.5\"/>", "app-free-tv": "<rect x=\"3.5\" y=\"6.5\" width=\"17\" height=\"12\" rx=\"2\"/><path d=\"M8.5 3.5l3.5 3 3.5-3M9.5 21h5\"/>", "app-academy": "<path d=\"M2.5 9.5L12 5l9.5 4.5L12 14z\"/><path d=\"M6.5 11.8v4.2c0 1.2 2.5 2.5 5.5 2.5s5.5-1.3 5.5-2.5v-4.2M21.5 9.5v5\"/>", "app-cert-forge": "<rect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"12\" rx=\"1.8\"/><path d=\"M7.5 9h9M7.5 12h5\"/><circle cx=\"16\" cy=\"17.5\" r=\"2.3\"/><path d=\"M14.8 19.5l-.8 2 2-1 2 1-.8-2\"/>", "app-cv-builder": "<path d=\"M7 3.5h7.5L19 8v12.5H7z\"/><path d=\"M14.5 3.5V8H19\"/><circle cx=\"12\" cy=\"12.2\" r=\"1.7\"/><path d=\"M9 17.5c.3-1.8 1.5-2.7 3-2.7s2.7.9 3 2.7\"/>", "app-diagnostic": "<path d=\"M3 12h4l2-5 4 10 2-5h6\"/>", "app-remote-assistant": "<path d=\"M4.5 14v-2a7.5 7.5 0 0 1 15 0v2\"/><rect x=\"3.5\" y=\"13.5\" width=\"3.5\" height=\"5.5\" rx=\"1.2\"/><rect x=\"17\" y=\"13.5\" width=\"3.5\" height=\"5.5\" rx=\"1.2\"/><path d=\"M18.5 19c0 1.5-2 2-5 2\"/>", "app-technician-os": "<rect x=\"3.5\" y=\"8\" width=\"17\" height=\"11\" rx=\"2\"/><path d=\"M9 8V6a1.5 1.5 0 0 1 1.500-1.5h3A1.500 1.500 0 0 1 15 6v2M3.500 13h17M11 13v2h2v-2\"/>", "app-html-workspace": "<path d=\"M8.5 7.5L4 12l4.5 4.5M15.5 7.5L20 12l-4.5 4.5M13.5 5l-3 14\"/>", "app-pixel-code": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"14\" rx=\"2\"/><path d=\"M7.5 10l3 2.5-3 2.5M12.5 15h4\"/>", "app-pixel-diagnose": "<circle cx=\"10.5\" cy=\"10.5\" r=\"6\"/><path d=\"M15 15l5 5M7.5 10.5h1.8l1-2 1.4 4 .9-2h1\"/>", "app-html-learning": "<path d=\"M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5v13c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5z\"/><path d=\"M12 6v13.5\"/>", "app-pixel-rescue": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><circle cx=\"12\" cy=\"12\" r=\"3.6\"/><path d=\"M6 6l3.5 3.5M18 6l-3.5 3.5M6 18l3.5-3.5M18 18l-3.5-3.5\"/>", "app-pixel-wifi": "<path d=\"M3.5 9.5a12 12 0 0 1 17 0M6.5 12.8a7.7 7.7 0 0 1 11 0M9.4 16a3.5 3.5 0 0 1 5.2 0\"/><circle cx=\"12\" cy=\"19\" r=\"1\" fill=\"currentColor\"/>", "app-pixel-office": "<rect x=\"3.5\" y=\"4.5\" width=\"17\" height=\"11\" rx=\"2\"/><path d=\"M9 20h6M12 15.5V20M7 9h6M7 12h10\"/>", "app-globe-cameras": "<circle cx=\"11\" cy=\"11\" r=\"7.5\"/><path d=\"M3.5 11h15M11 3.5c2.600 2.700 2.600 12.300 0 15M11 3.5c-2.600 2.700-2.600 12.300 0 15\"/><circle cx=\"17.500\" cy=\"17.500\" r=\"2.700\"/>", "app-drive-manager": "<rect x=\"9\" y=\"3.5\" width=\"6\" height=\"7\" rx=\"1\"/><path d=\"M10.800 6.500h.01M13.200 6.500h.01\"/><rect x=\"7\" y=\"10.500\" width=\"10\" height=\"10\" rx=\"2\"/>", "app-freetv-android": "<rect x=\"7\" y=\"3\" width=\"10\" height=\"18\" rx=\"2\"/><path d=\"M10 8.500l5 3.500-5 3.500z\"/>"};
 function emblem(id){
   if(PICTO[id]) return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${PICTO[id]}</svg>`;
   return genEmblem(id);
@@ -1282,7 +1516,7 @@ REPOS.forEach(a=>{
       }else{
         body.innerHTML=`<div class="rp-native"><div class="rp-badge">${a.icon}</div><h3>${esc(a.name)}</h3>
           <div class="rp-tag warn">${esc(a.note)}</div><p>${esc(a.desc)}</p>
-          <p class="rp-dim">This repo is not a browser app, so it cannot run inside a browser window. The OS does not pretend otherwise.</p>
+          <p class="rp-dim">${a.mode==="server"?"This app talks to its own backend, so it cannot run as an offline window inside the OS.":"This repo is not a browser app, so it cannot run inside a browser window."} The OS does not pretend otherwise.</p>
           <a class="rp-btn" href="${repoUrl(a)}" target="_blank" rel="noopener">OPEN SOURCE REPO ↗</a></div>`;
       }
     }
@@ -1344,7 +1578,7 @@ registerApp({
       chips.innerHTML=cats.map(c=>`<button class="rp-chip${c===cat?" on":""}" data-c="${esc(c)}">${esc(c.toUpperCase())}</button>`).join("");
       const f=REPOS.filter(a=>(cat==="ALL"||a.cat===cat)&&(!q||(a.name+" "+a.cat+" "+a.desc+" "+a.repo).toLowerCase().includes(q)));
       const live=REPOS.filter(a=>a.mode==="capsule").length;
-      count.textContent=`${live} RUN OFFLINE IN THE OS · ${REPOS.length-live} NATIVE-ONLY · ${REPOS.length} REPOS`;
+      count.textContent=`${live} RUN OFFLINE IN THE OS · ${REPOS.length-live} OUTSIDE THE OS · ${REPOS.length} REPOS`;
       grid.innerHTML=f.length?f.map(a=>`<div class="rp-card"><div class="rp-row"><div class="rp-badge">${a.icon}</div><div><h4>${esc(a.name)}</h4><div class="rp-cat">${esc(a.cat.toUpperCase())}</div></div></div>
         <p>${esc(a.desc)}</p>
         <span class="rp-tag${a.mode==="capsule"?"":" warn"}">${a.mode==="capsule"?"RUNS OFFLINE IN OS":esc(a.note)}</span>

@@ -1,0 +1,258 @@
+<!doctype html><html lang="en"><head><script>(function(){
+var F={"manifest.webmanifest":["application/manifest+json","ewogIm5hbWUiOiAiUElYT1JBIFx1MjAxNCBJbWFnZXMuIFJlaW1hZ2luZWQuIiwKICJzaG9ydF9uYW1lIjogIlBJWE9SQSIsCiAiZGVzY3JpcHRpb24iOiAiVXBsb2FkIGEgcGhvdG8sIGRlc2NyaWJlIHRoZSBjaGFuZ2UsIGFuZCBsZXQgQUkgdHJhbnNmb3JtIGl0LiIsCiAiaWQiOiAiLi8iLAogInN0YXJ0X3VybCI6ICIuLz9zb3VyY2U9cHdhIiwKICJzY29wZSI6ICIuLyIsCiAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwKICJvcmllbnRhdGlvbiI6ICJwb3J0cmFpdCIsCiAiYmFja2dyb3VuZF9jb2xvciI6ICIjMDQwQzBDIiwKICJ0aGVtZV9jb2xvciI6ICIjMDQwQzBDIiwKICJjYXRlZ29yaWVzIjogWwogICJwaG90byIsCiAgInByb2R1Y3Rpdml0eSIKIF0sCiAiaWNvbnMiOiBbCiAgewogICAic3JjIjogImljb24tMTkyLnBuZyIsCiAgICJzaXplcyI6ICIxOTJ4MTkyIiwKICAgInR5cGUiOiAiaW1hZ2UvcG5nIiwKICAgInB1cnBvc2UiOiAiYW55IgogIH0sCiAgewogICAic3JjIjogImljb24tNTEyLnBuZyIsCiAgICJzaXplcyI6ICI1MTJ4NTEyIiwKICAgInR5cGUiOiAiaW1hZ2UvcG5nIiwKICAgInB1cnBvc2UiOiAiYW55IgogIH0sCiAgewogICAic3JjIjogIm1hc2thYmxlLTUxMi5wbmciLAogICAic2l6ZXMiOiAiNTEyeDUxMiIsCiAgICJ0eXBlIjogImltYWdlL3BuZyIsCiAgICJwdXJwb3NlIjogIm1hc2thYmxlIgogIH0KIF0sCiAic2hvcnRjdXRzIjogWwogIHsKICAgIm5hbWUiOiAiTmV3IHRyYW5zZm9ybWF0aW9uIiwKICAgInVybCI6ICIuLz9zb3VyY2U9c2hvcnRjdXQiLAogICAiaWNvbnMiOiBbCiAgICB7CiAgICAgInNyYyI6ICJpY29uLTE5Mi5wbmciLAogICAgICJzaXplcyI6ICIxOTJ4MTkyIgogICAgfQogICBdCiAgfSwKICB7CiAgICJuYW1lIjogIk15IENyZWF0aW9ucyIsCiAgICJ1cmwiOiAiLi8jY3JlYXRpb25zIiwKICAgImljb25zIjogWwogICAgewogICAgICJzcmMiOiAiaWNvbi0xOTIucG5nIiwKICAgICAic2l6ZXMiOiAiMTkyeDE5MiIKICAgIH0KICAgXQogIH0KIF0KfQ=="]};
+function key(u){try{u=String((u&&u.url)||u);}catch(e){return null}
+ u=u.split('#')[0].split('?')[0];
+ if(/^(https?:|\/\/|blob:|data:)/.test(u)){try{var o=new URL(u,location.href);if(o.origin!==location.origin)return null;u=o.pathname}catch(e){return null}}
+ u=u.replace(/^(\.\/)+/,'').replace(/^\//,'');var b=u.split('/').pop();return F.hasOwnProperty(b)?b:null}
+function bytes(b){var s=atob(b),a=new Uint8Array(s.length);for(var i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a}
+var of=window.fetch;
+if(of){window.fetch=function(i,o){var k=key(i);if(k){var d=F[k];return Promise.resolve(new Response(bytes(d[1]),{status:200,headers:{'Content-Type':d[0]}}))}return of.apply(this,arguments)}}
+var cache={};
+window.__capsuleBlobURL=function(n){var k=key(n);if(!k)return n;if(!cache[k]){var d=F[k];cache[k]=URL.createObjectURL(new Blob([bytes(d[1])],{type:d[0]}))}return cache[k]};
+try{if(navigator.serviceWorker){navigator.serviceWorker.register=function(){return Promise.resolve({scope:'./',installing:null,waiting:null,active:null,update:function(){return Promise.resolve()},unregister:function(){return Promise.resolve(true)},addEventListener:function(){}})}}}catch(e){}
+})();</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#040C0C"><meta name="color-scheme" content="dark"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="PIXORA"><meta name="description" content="PIXORA: upload a photo, describe the change, and AI transforms it.">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAWfmNhQlgAABZ+anVtYgAAAB5qdW1kYzJwYQARABCAAACqADibcQNjMnBhAAAAFlhqdW1iAAAAR2p1bWRjMm1hABEAEIAAAKoAOJtxA3VybjpjMnBhOmQ5ZGU4YTkyLTZiMDEtNDY4Yy1iODMxLTE1NGJlNmMzYTE5MQAAAAOTanVtYgAAAClqdW1kYzJhcwARABCAAACqADibcQNjMnBhLmFzc2VydGlvbnMAAAAAuGp1bWIAAABEanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5pbmdyZWRpZW50LnYzAAAAABhjMnNozXGvXJmtq3kRuAm/FhjR5AAAAGxjYm9yo2lkYzpmb3JtYXRpaW1hZ2UvcG5namluc3RhbmNlSUR4LHhtcDppaWQ6Mzk0MzA4MTAtZWRlMS00OGVkLWIyZjItMjNiYTgwZjAyY2RhbHJlbGF0aW9uc2hpcGhwYXJlbnRPZgAAAeJqdW1iAAAAQWp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuYWN0aW9ucy52MgAAAAAYYzJzaIK74N3Y060zoSO7gjriP0IAAAGZY2JvcqJnYWN0aW9uc4KiZmFjdGlvbmtjMnBhLm9wZW5lZGpwYXJhbWV0ZXJzoWtpbmdyZWRpZW50c4GiY3VybHgtc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5pbmdyZWRpZW50LnYzZGhhc2hYIB3lCgJC1vhqLRGpY6km3dtQP93rVZ3Oxdq5FEvhpXmBpGZhY3Rpb254HWNvbS5hbnRocm9waWMuY2xhdWRlLnByb3ZpZGVkanBhcmFtZXRlcnOheB9jb20uYW50aHJvcGljLm9yaWdpbi1jb25maWRlbmNlZ3Vua25vd25rZGVzY3JpcHRpb254ZkNsYXVkZSBwcm92aWRlZCB0aGlzIGZpbGUgYXQgdGhlIHJlcXVlc3Qgb2YgYSB1c2VyIGFuZCBtYXkgaGF2ZSBjcmVhdGVkIG9yIG1vZGlmaWVkIHRoZSBmaWxlIGNvbnRlbnRzLm1zb2Z0d2FyZUFnZW50oWRuYW1lZkNsYXVkZXJhbGxBY3Rpb25zSW5jbHVkZWT1AAAAyGp1bWIAAABAanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5oYXNoLmRhdGEAAAAAGGMyc2io+TD8J7HWhVVkOVBY8sg9AAAAgGNib3KlY2FsZ2ZzaGEyNTZjcGFkTQAAAAAAAAAAAAAAAABkaGFzaFggsR2j6r1aR+OYvQu9/vodJEDostmhqJFG2scsQoDm4SxkbmFtZW5qdW1iZiBtYW5pZmVzdGpleGNsdXNpb25zgaJlc3RhcnQYIWZsZW5ndGgZFooAAAI+anVtYgAAACdqdW1kYzJjbAARABCAAACqADibcQNjMnBhLmNsYWltLnYyAAAAAg9jYm9ypWNhbGdmc2hhMjU2aXNpZ25hdHVyZXhNc2VsZiNqdW1iZj0vYzJwYS91cm46YzJwYTpkOWRlOGE5Mi02YjAxLTQ2OGMtYjgzMS0xNTRiZTZjM2ExOTEvYzJwYS5zaWduYXR1cmVqaW5zdGFuY2VJRHgseG1wOmlpZDpmNzZhYjlkYi02OGVjLTRkNTAtYjBkYS1iYTYzMGMzMGRiNDNyY3JlYXRlZF9hc3NlcnRpb25zg6JjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggHeUKAkLW+GotEaljqSbd21A/3etVnc7F2rkUS+GleYGiY3VybHgqc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5hY3Rpb25zLnYyZGhhc2hYILN10ATLDo6LjVuawmzJF9vcmUbp5pXcG5hXhwijtkRGomN1cmx4KXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaGFzaC5kYXRhZGhhc2hYIFHSvQOLzHemjzROD/XsBat5s+q1s72eOb04c11nrtr/dGNsYWltX2dlbmVyYXRvcl9pbmZvo2RuYW1lb0FudGhyb3BpYyBGaWxlc2d2ZXJzaW9uZTEuMC4wa3NwZWNWZXJzaW9uZTIuNC4wAAAQOGp1bWIAAAAoanVtZGMyY3MAEQAQgAAAqgA4m3EDYzJwYS5zaWduYXR1cmUAAAAQCGNib3LShFkCEqIBJhghWQIKMIICBjCCAY2gAwIBAgIUQOWgCu7COdC+uIP6BkIFPWdVEwAwCgYIKoZIzj0EAwMwSTEXMBUGA1UEChMOQW50aHJvcGljLCBQQkMxLjAsBgNVBAMTJUFudGhyb3BpYyBDb250ZW50IENyZWRlbnRpYWxzIFJvb3QgQ0EwHhcNMjYwODA3MTg0MzU2WhcNMjgwODA2MTk0MzU2WjBEMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEpMCcGA1UEAxMgQW50aHJvcGljIENsYXVkZSBDb250ZW50IFNpZ25pbmcwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASYegpry1AYBRTVNL1CpTlbROnY3dey+UrsF9C3phYrATN3ZHf93Mo8RQN0KOUuOn19P4oWNFWe5n2/She9N7eTo1gwVjAOBgNVHQ8BAf8EBAMCB4AwFQYDVR0lBA4wDAYKKwYBBAGD6F4CATAMBgNVHRMBAf8EAjAAMB8GA1UdIwQYMBaAFM5R4gSBTmRbI/jjxM+aPpzB11zCMAoGCCqGSM49BAMDA2cAMGQCMDFzHRSeAXrSy1WOzkbhPZ6Km2wGTmZ/2gK18k8BQGXyqz88Rdrz6CTX9flAnYNVxgIwcF9c3fVhqmJKpi+UhasNUMko69cyX6STPfta3Q8EjyzDjzoyrol46FP6VFHhvUcJoWNwYWRZDZ4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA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"><title>PIXORA — Images. Reimagined.</title>
+<script>// Set to your deployed Worker URL (no trailing slash). Leave "" when using server.js on the same origin.
+window.PIXORA_API = "https://pixora-api.lindokuhlerojasmabika.workers.dev";
+// Built-in app key so installed copies (Android/iOS) work without typing a key. Public by design: it can be revoked and is rate limited.
+// It must match the PIXORA_APP_KEY secret on the Worker. A key typed in Settings still takes priority.
+window.PIXORA_APP_KEY = "pxa_7a6ce0d4113bafb1f5343cc0caf62f7ac75592c76a965f0c";
+</script><style>
+:root{--bg:#07070A;--bg2:#101016;--sf:#1A1A22;--gold:#00D4AA;--vio:#7B2FFF;--tx:#F1EEFA;--tx2:#9A90B8;--bd:#2A2A38;--ok:#00D4AA;--err:#c46a6a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+button,textarea,input{font:inherit;color:inherit}a{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+header{display:flex;align-items:center;gap:24px;padding:14px 28px;border-bottom:1px solid var(--bd);background:var(--bg2);flex-wrap:wrap}
+.logo{font-weight:300;font-size:22px;letter-spacing:.38em;color:var(--tx)}.logo b{color:var(--gold);font-weight:600}
+nav{display:flex;gap:4px;flex-wrap:wrap}nav button{background:none;border:0;padding:8px 12px;color:var(--tx2);cursor:pointer;border-bottom:2px solid transparent}
+nav button[aria-current=true]{color:var(--tx);border-color:var(--gold)}
+main{max-width:1100px;margin:0 auto;padding:32px 20px 64px}
+h1{font-weight:200;font-size:clamp(28px,5vw,46px);letter-spacing:.12em;margin:0}.sub{color:var(--tx2);margin:6px 0 28px}
+h2{font-size:14px;letter-spacing:.14em;font-weight:600;margin:28px 0 10px}
+.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:28px}@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.drop{border:1px dashed #524B6A;background:var(--bg2);min-height:340px;display:grid;place-items:center;text-align:center;padding:16px;cursor:pointer;border-radius:4px}
+.drop.over{border-color:var(--vio)}.drop img{max-width:100%;max-height:420px;display:block;margin:auto}
+.meta{color:var(--tx2);font-size:13px;margin:8px 0;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+textarea{width:100%;min-height:130px;background:var(--sf);border:1px solid var(--bd);padding:14px;border-radius:4px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.chip{background:var(--bg2);border:1px solid var(--bd);color:var(--tx2);padding:6px 10px;border-radius:20px;cursor:pointer;font-size:13px}.chip:hover{color:var(--tx);border-color:var(--gold)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;font-size:14px}.opts label{display:flex;gap:8px;align-items:center;cursor:pointer}input[type=checkbox]{accent-color:var(--gold)}
+.btn{background:var(--gold);color:#07070A;border:0;padding:14px 28px;font-weight:600;letter-spacing:.14em;cursor:pointer;border-radius:3px;width:100%;margin-top:20px}
+.btn:disabled{opacity:.4;cursor:not-allowed}.btn.alt{background:none;color:var(--tx);border:1px solid var(--bd);width:auto;margin:0;padding:10px 18px;letter-spacing:.06em;font-weight:500}
+.btn.alt:hover{border-color:var(--gold)}.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.panel{background:var(--bg2);border:1px solid var(--bd);padding:20px;border-radius:4px;margin-top:20px}
+.err{border-color:var(--err);color:#e3b4b4}.ok{color:var(--ok)}
+.spin{width:28px;height:28px;border:2px solid var(--bd);border-top-color:var(--gold);border-radius:50%;animation:s 1s linear infinite;margin-bottom:10px}@keyframes s{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.spin{animation-duration:4s}}
+.cmp{position:relative;max-width:760px;margin:0 auto;user-select:none;touch-action:none;overflow:hidden;background:#000}.cmp img{display:block;width:100%}
+.cmp .top{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}.cmp .top img{height:100%;object-fit:cover}
+.cmp .bar{position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--gold)}.cmp .bar::after{content:"";position:absolute;top:50%;left:-13px;width:28px;height:28px;border-radius:50%;background:var(--gold);transform:translateY(-50%)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.lbl{position:absolute;bottom:8px;font-size:12px;background:#000a;padding:2px 8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}.card{background:var(--bg2);border:1px solid var(--bd);padding:10px}.card img{width:100%;aspect-ratio:1;object-fit:cover;display:block;cursor:zoom-in}
+.card p{font-size:13px;color:var(--tx2);margin:8px 0}
+.hide{display:none!important}dialog{background:var(--bg);border:1px solid var(--bd);padding:8px;max-width:95vw}dialog::backdrop{background:#000c}dialog img{max-width:92vw;max-height:85vh;display:block}
+input[type=text],input[type=password]{width:100%;background:var(--sf);border:1px solid var(--bd);padding:10px;border-radius:4px}
+ol li{margin:8px 0}footer{border-top:1px solid var(--bd);background:var(--bg2);padding:20px 28px;color:var(--tx2);font-size:13px;display:flex;gap:8px 28px;flex-wrap:wrap;justify-content:space-between}footer strong{color:var(--tx)}
+
+html{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:contain}
+header{padding-top:max(14px,env(safe-area-inset-top));position:sticky;top:0;z-index:20}
+.btn,.chip,nav button{min-height:48px}.chip{min-height:40px;display:inline-flex;align-items:center}
+.btn{border-radius:24px;transition:transform .08s}.btn:active{transform:scale(.97)}
+.drop,.panel,.card,textarea,.cmp{border-radius:20px}textarea{font-size:16px}
+nav button{display:flex;align-items:center;gap:8px}
+.toast{position:fixed;left:16px;right:16px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:40;background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:12px 16px;text-align:center}
+@media(max-width:700px){
+ header{padding:12px 16px;gap:8px}.logo{font-size:19px}
+ main{padding:20px 16px calc(150px + env(safe-area-inset-bottom))}
+ footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+ #nav{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#101016ee;backdrop-filter:blur(12px);border-top:1px solid var(--bd);padding:6px 4px calc(6px + env(safe-area-inset-bottom));gap:0;flex-wrap:nowrap}
+ #nav button{flex:1;flex-direction:column;gap:2px;font-size:11px;padding:6px 0;border:0;border-radius:16px;min-width:0}
+ #nav button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+ #nav button[aria-current=true]{color:var(--gold);background:#00d4aa1a}
+ #go{position:sticky;bottom:calc(84px + env(safe-area-inset-bottom));z-index:15;box-shadow:0 6px 24px #000a}
+ .drop{min-height:260px}.opts{grid-template-columns:1fr}.opts label{min-height:44px}
+ .row .btn.alt{flex:1 1 45%;justify-content:center;text-align:center}
+}
+@media(min-width:701px){#camrow{display:none}}
+@media (display-mode:standalone){footer{font-size:12px}}
+
+:root{--bg:#040C0C;--bg2:#081412;--sf:#0A1717;--bd:#00D4AA2b;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+body{background:radial-gradient(900px 520px at 0% 0%,#00d4aa24,transparent 62%),radial-gradient(760px 620px at 100% 35%,#00d4aa1a,transparent 62%),#040C0C;background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520'%3E%3Cg stroke='%2300d4aa' stroke-linecap='round' stroke-opacity='.5' stroke-width='1.3'%3E%3Cpath d='M30 60l14 6M120 190l10 4M60 330l16 6M200 450l12 5M300 90l9 3M420 260l13 5M470 420l10 4M360 480l12 5'/%3E%3C/g%3E%3C/svg%3E");-webkit-mask-image:linear-gradient(90deg,#000,transparent 24%,transparent 76%,#000);mask-image:linear-gradient(90deg,#000,transparent 24%,transparent 76%,#000);opacity:.6}
+header{background:#040c0ccc;backdrop-filter:blur(10px);border-bottom:1px solid #00d4aa1f;padding-left:max(24px,calc((100vw - 1240px)/2));padding-right:max(24px,calc((100vw - 1240px)/2));gap:24px}
+.brand{display:flex;align-items:center;gap:14px}.word{font-weight:700;font-size:26px;letter-spacing:.36em;line-height:1}.tag{font:11px var(--mono);letter-spacing:.3em;color:var(--tx2);margin-top:6px}
+nav{margin:0 auto}
+.pill{display:flex;align-items:center;gap:10px;border:1px solid var(--bd);border-radius:999px;padding:10px 18px;font:11px var(--mono);letter-spacing:.22em;color:#9fe9d6;background:#00d4aa0d}
+.pill i{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}.pill.off i{background:var(--err);box-shadow:none}
+main{max-width:1240px}
+.studio{display:grid;grid-template-columns:minmax(320px,440px) 1fr;gap:28px;align-items:start}
+.pane{border:1px solid var(--bd);border-radius:28px;background:linear-gradient(180deg,#0b1a1a99,#06100f99);padding:26px;box-shadow:inset 0 1px 0 #00d4aa14}
+.pane h1{font-size:15px;font-weight:600;letter-spacing:.32em}.pane .sub{font:12px var(--mono);letter-spacing:.14em;margin:6px 0 0}
+.sec{display:flex;align-items:center;gap:12px;font:600 11px/1 var(--mono);letter-spacing:.28em;color:var(--gold);margin:26px 0 12px}
+.sec::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#00d4aa44,transparent)}
+.mono{font:11px var(--mono);letter-spacing:.2em;color:#9fe9d6;display:block}.dim{color:var(--tx2)}
+.drop{min-height:220px;border:1px dashed #00d4aa40;border-radius:18px;background:#00d4aa08}.drop img{max-height:280px;border-radius:10px}
+textarea{background:#0a1515;border:1px solid #00d4aa26;border-radius:16px;margin-top:8px;min-height:110px}
+.chip{font:12px var(--mono);letter-spacing:.04em;border-color:#00d4aa2e;background:#00d4aa0a;color:#9fe9d6;border-radius:999px}
+.btn{font-family:var(--mono);font-size:14px;letter-spacing:.32em;border-radius:22px;min-height:58px;background:linear-gradient(100deg,#00d4aa,#2de6bd 55%,#c9fff1)}
+.btn.alt{font-family:var(--mono);font-size:11px;letter-spacing:.16em;border-radius:14px;min-height:44px;background:#00d4aa0a;border:1px solid #00d4aa38;color:#9fe9d6;text-decoration:none;display:inline-flex;align-items:center}
+.note{font-size:12px;color:var(--tx2);border:1px solid #00d4aa1f;border-radius:14px;padding:12px 14px;margin:18px 0 0}
+.ct{font-size:24px;font-weight:300;letter-spacing:.14em;margin-bottom:4px}
+.frame{position:relative;min-height:440px;margin-top:18px;border:1px solid #00d4aa22;border-radius:20px;background:#050d0d;display:grid;place-items:center;padding:20px}
+.frame::before,.frame::after{content:"";position:absolute;width:22px;height:22px;border:1px solid #00d4aa66}
+.frame::before{top:10px;left:10px;border-right:0;border-bottom:0}.frame::after{bottom:10px;right:10px;border-left:0;border-top:0}
+.mid{text-align:center}#result{width:100%}.cmp{border-radius:14px}
+.frame:has(#busy:not(.hide)) #empty,.frame:has(#fail:not(.hide)) #empty{display:none}
+#rbtns{margin-top:12px}.panel{background:#0a1717;border-color:var(--bd)}
+h2{font:600 11px var(--mono);letter-spacing:.28em;color:var(--gold)}
+section:not(#studio){max-width:900px;margin:0 auto}
+@media(max-width:900px){.studio{grid-template-columns:1fr}.tag{display:none}.frame{min-height:300px}}
+@media(max-width:700px){.word{font-size:20px}.pill{padding:8px 12px;letter-spacing:.12em;font-size:10px;margin-left:auto}#install{display:none}#nav{background:#061010ee}.pane{padding:18px;border-radius:22px}.brand svg{width:36px;height:36px}}
+</style></head><body>
+<header><div class="brand"><svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true"><polygon points="23,2 42,12.5 42,33.5 23,44 4,33.5 4,12.5" fill="none" stroke="#00D4AA" stroke-width="1.6"/><polygon points="23,8 37,15.5 37,30.5 23,38 9,30.5 9,15.5" fill="none" stroke="#00D4AA" stroke-opacity=".35"/><text x="23" y="28.5" text-anchor="middle" font-size="15" font-weight="700" fill="#00D4AA" font-family="system-ui,sans-serif">Px</text></svg><div><div class="word">PIXORA</div><div class="tag">IMAGE TRANSFORMATION ENGINE</div></div></div>
+<nav id="nav" aria-label="Main"><button data-v="studio"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.6"/><path d="M21 16l-5-5-9 10"/></svg><span>Studio</span></button><button data-v="creations"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>My Creations</span></button><button data-v="how"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 115 .3c0 1.7-2.5 2-2.5 3.7M12 17h.01"/></svg><span>How It Works</span></button><button data-v="account"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Account</span></button><button data-v="settings"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 00-.1-1.2l2-1.5-2-3.4-2.3.9a7 7 0 00-2-1.2L14.3 3h-4l-.4 2.6a7 7 0 00-2 1.2l-2.3-.9-2 3.4 2 1.5A7 7 0 005 12a7 7 0 00.1 1.2l-2 1.5 2 3.4 2.3-.9a7 7 0 002 1.2l.4 2.6h4l.4-2.6a7 7 0 002-1.2l2.3.9 2-3.4-2-1.5c.1-.4.1-.8.1-1.2z"/></svg><span>Settings</span></button></nav><button class="btn alt hide" id="install">Install app</button><div class="pill" id="pill"><i></i><span>CHECKING</span></div></header>
+<main>
+<section id="studio">
+<div id="cfgwarn" class="panel err hide"></div>
+<div class="studio" id="work">
+<div class="pane">
+<h1>PIXORA STUDIO</h1><p class="sub">Your image. Your command.</p>
+<div class="sec">01 / SOURCE</div>
+<div class="drop" id="drop" tabindex="0" role="button" aria-label="Upload an image"><div id="dropmsg"><p><strong>Drop a photograph here</strong></p><p class="sub">or tap to choose · JPG, JPEG, PNG, WEBP</p></div><img id="prev" class="hide" alt="Uploaded image preview"></div>
+<input id="cam" type="file" accept="image/*" capture="environment" class="hide"><input id="file" type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" class="hide">
+<div class="row" id="camrow"><button class="btn alt" id="camBtn" type="button">Take a photo</button></div>
+<div class="meta hide" id="meta"><span id="info"></span><button class="btn alt" id="replace">Replace</button><button class="btn alt" id="remove">Remove</button></div>
+<div id="uerr" class="ok err hide" style="margin-top:8px"></div>
+<div class="sec">02 / INSTRUCTION</div>
+<label class="mono" for="prompt">WHAT SHOULD CHANGE?</label>
+<textarea id="prompt" maxlength="1000" placeholder="Describe exactly how you want your image transformed..."></textarea>
+<div class="chips" id="chips"></div>
+<div class="sec">03 / KEEP UNCHANGED</div>
+<div class="opts" id="opts"></div>
+<button class="btn" id="go">✦ TRANSFORM IMAGE</button>
+<p class="note">Your photo is sent through the PIXORA server to Magic Hour for processing. PIXORA does not store it. Creations stay in this browser.</p>
+</div>
+<div class="pane">
+<div class="ct">The Image Chamber</div><div class="mono dim">OUTPUT / 01</div>
+<div class="frame" id="frame">
+<div id="empty" class="mono dim mid">Your transformed image appears here.</div>
+<div id="busy" class="hide mid" role="status" aria-live="polite"><div class="spin" style="margin:0 auto 10px"></div><strong>PIXORA IS WORKING</strong><p class="sub" style="margin:4px 0 0">Reconstructing your visual instruction...</p></div>
+<div id="fail" class="hide mid err" role="alert"><p id="failmsg"></p><button class="btn alt" id="retry">Retry</button></div>
+<div id="result" class="hide">
+<div class="cmp" id="cmp"><img id="rOrig" alt="Original"><div class="top"><img id="rNew" alt="Transformed"></div><div class="bar"></div><span class="lbl" style="left:8px">Transformed</span><span class="lbl" style="right:8px">Original</span><input type="range" min="0" max="100" value="50" id="range" aria-label="Comparison slider"></div>
+</div></div>
+<div class="mono dim" id="rmeta" style="margin-top:14px"></div>
+<div class="row" id="rbtns"><button class="btn alt" id="full">Full-size preview</button><a class="btn alt" id="dl" download>Download image</a><button class="btn alt" id="again">Transform again</button><button class="btn alt" id="newp">Start new project</button></div>
+</div>
+</div></section>
+
+<section id="creations" class="hide"><h1>MY CREATIONS</h1><p class="sub">Stored only in this browser. Nothing is kept on the PIXORA server.</p><div class="cards" id="cards"></div><p id="empty" class="sub">No creations yet. Transform an image in the Studio.</p></section>
+
+<section id="how" class="hide"><h1>HOW IT WORKS</h1><p class="sub">Upload, instruct, compare.</p>
+<ol><li>Upload a JPG, PNG or WEBP photograph.</li><li>Describe the change in your own words.</li><li>Choose what must stay the same. Each choice is added to the instruction sent to the AI model.</li><li>Press TRANSFORM IMAGE and wait for the model.</li><li>Compare with the slider and download the result.</li></ol>
+<p>PIXORA edits your photograph; it does not generate an unrelated picture. Results depend on the editing model the server is configured with, and preservation settings are requests to that model, not guarantees.</p></section>
+
+<section id="account" class="hide"><h1>ACCOUNT</h1><p class="sub">Privacy</p><div class="panel"><p>PIXORA has no sign-in. Your creations live in this browser only and disappear if you clear site data.</p>
+<p>When you press TRANSFORM IMAGE, your photograph and instruction are sent through the PIXORA server to Magic Hour for processing. The PIXORA server does not save or log image contents. Magic Hour and its model providers apply their own data policies, and Magic Hour may keep your image and the result in its own storage under those policies.</p>
+<p>The PIXORA server does not delete anything automatically because it stores nothing.</p><p>Operator: PixelProTech Solutions (Pty) Ltd, Reg 2026/622131/07, Gauteng, South Africa. Contact: pixelprotechsolutions@proton.me · 065 197 1461.</p><button class="btn alt" id="wipe">Delete all my creations</button></div></section>
+
+<section id="settings" class="hide"><h1>SETTINGS</h1><p class="sub">Saved in this browser.</p><div class="panel">
+<label class="opts" style="display:flex;gap:8px"><input type="checkbox" id="saveOrig"> Also save the original photograph with each creation</label>
+<h2>ACCESS KEY</h2><input type="password" id="key" placeholder="Only needed if the server requires one"><div class="row"><button class="btn alt" id="saveSet">Save settings</button><span id="saved" class="ok"></span></div>
+<h2>SERVER</h2><p id="srv" class="sub"></p></div></section>
+</main>
+<footer><div><strong>PIXORA</strong> is a PixelProTech Solutions (Pty) Ltd digital system.<br>Reg 2026/622131/07 · Johannesburg · Pretoria · Centurion · Gauteng, South Africa</div><div><a href="https://pixelprotechsolutions.co.za">pixelprotechsolutions.co.za</a><br><a href="mailto:pixelprotechsolutions@proton.me">pixelprotechsolutions@proton.me</a> · 065 197 1461</div></footer>
+<dialog id="dlg"><img id="dlgimg" alt="Full-size preview"><div class="row"><button class="btn alt" id="dlgx">Close</button></div></dialog>
+<script>
+const API=(window.PIXORA_API||"").replace(/\/$/,"");const $=s=>document.querySelector(s),LS=localStorage;
+let cfg={},orig=null,origUrl=null,resBlob=null,resUrl=null,busy=false,lastCtl=null;
+const ALLOWED=["image/jpeg","image/png","image/webp"];
+const EX=["Make me wear a white T-shirt.","Change my jacket to a black leather jacket.","Give me a professional corporate outfit.","Replace the background with a modern office.","Change the environment to a beach at sunset.","Make the lighting look like professional studio photography.","Change the colour of my shoes to white."];
+const PRES=[["face","Preserve original face"],["hair","Preserve hairstyle"],["body","Preserve body proportions"],["background","Preserve original background"],["composition","Preserve image composition"],["lighting","Preserve lighting"],["identity","Preserve original identity"]];
+$("#chips").innerHTML=EX.map(t=>`<button type="button" class="chip">${t}</button>`).join("");
+$("#chips").onclick=e=>{if(e.target.classList.contains("chip"))$("#prompt").value=e.target.textContent};
+$("#opts").innerHTML=PRES.map(([k,t])=>`<label><input type="checkbox" value="${k}"> ${t}</label>`).join("");
+// navigation
+function view(v){["studio","creations","how","account","settings"].forEach(x=>$("#"+x).classList.toggle("hide",x!==v));document.querySelectorAll("#nav button").forEach(b=>b.setAttribute("aria-current",b.dataset.v===v));if(v==="creations")renderCreations()}
+$("#nav").onclick=e=>{const b=e.target.closest("button");if(b){view(b.dataset.v);scrollTo(0,0)}};view(location.hash==="#creations"?"creations":"studio");
+function setPill(ok){const p=$("#pill");p.classList.toggle("off",!ok);p.querySelector("span").textContent=ok?"ENGINE ONLINE":"ENGINE OFFLINE"}
+// config
+fetch(API+"/api/config").then(r=>r.json()).then(c=>{cfg=c;setPill(c.configured);$("#srv").textContent=c.configured?`Model: ${c.model}. Max upload ${c.maxUploadMB} MB.`:"Not configured.";if(!c.configured){const w=$("#cfgwarn");w.textContent="This server has no Magic Hour API key configured. Set the MAGIC_HOUR_API_KEY secret on the worker.";w.classList.remove("hide")}}).catch(()=>{setPill(false);$("#cfgwarn").textContent="Cannot reach the PIXORA server.";$("#cfgwarn").classList.remove("hide")});
+// upload
+const kb=n=>n>1048576?(n/1048576).toFixed(2)+" MB":Math.round(n/1024)+" KB";
+function uerr(m){const e=$("#uerr");e.textContent=m||"";e.classList.toggle("hide",!m)}
+function setImage(f){uerr();
+ if(!f)return;
+ if(!ALLOWED.includes(f.type)&&!/\.(jpe?g|png|webp)$/i.test(f.name))return uerr("Unsupported format. Use JPG, JPEG, PNG or WEBP.");
+ const max=(cfg.maxUploadMB||8)*1048576;if(f.size>max)return uerr(`File is ${kb(f.size)}. The limit is ${cfg.maxUploadMB||8} MB.`);
+ if(origUrl)URL.revokeObjectURL(origUrl);orig=f;origUrl=URL.createObjectURL(f);
+ const im=$("#prev");im.onload=()=>{$("#info").textContent=`${f.name} · ${im.naturalWidth}×${im.naturalHeight}px · ${kb(f.size)}`};im.src=origUrl;
+ im.classList.remove("hide");$("#dropmsg").classList.add("hide");$("#meta").classList.remove("hide")}
+function clearImage(){if(origUrl)URL.revokeObjectURL(origUrl);orig=origUrl=null;$("#prev").classList.add("hide");$("#prev").removeAttribute("src");$("#dropmsg").classList.remove("hide");$("#meta").classList.add("hide");$("#file").value="";uerr()}
+$("#drop").onclick=()=>$("#file").click();$("#drop").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();$("#file").click()}};
+$("#file").onchange=e=>setImage(e.target.files[0]);$("#cam").onchange=e=>setImage(e.target.files[0]);$("#camBtn").onclick=()=>$("#cam").click();$("#replace").onclick=()=>$("#file").click();$("#remove").onclick=clearImage;
+["dragover","dragenter"].forEach(t=>$("#drop").addEventListener(t,e=>{e.preventDefault();$("#drop").classList.add("over")}));
+["dragleave","drop"].forEach(t=>$("#drop").addEventListener(t,e=>{e.preventDefault();$("#drop").classList.remove("over")}));
+$("#drop").addEventListener("drop",e=>setImage(e.dataTransfer.files[0]));
+// transform
+function showFail(m){$("#failmsg").textContent=m;$("#fail").classList.remove("hide")}
+async function run(){
+ if(busy)return;$("#fail").classList.add("hide");
+ if(!orig)return showFail("No image uploaded. Add a photograph first.");
+ const prompt=$("#prompt").value.trim();if(!prompt)return showFail("Missing instruction. Describe what should change.");
+ const fd=new FormData();fd.append("image",orig);fd.append("prompt",prompt);
+ fd.append("preserve",JSON.stringify([...document.querySelectorAll("#opts input:checked")].map(i=>i.value)));
+ busy=true;$("#go").disabled=true;$("#busy").classList.remove("hide");$("#frame").scrollIntoView({block:"nearest"});
+ const ctl=new AbortController();lastCtl=ctl;const h={};const k=(LS.pixKey||"").trim()||window.PIXORA_APP_KEY||"";if(k)h["x-pixora-key"]=k;
+ try{
+  const r=await fetch(API+"/api/transform",{method:"POST",body:fd,headers:h,signal:ctl.signal});
+  if(!r.ok){let m="Transformation failed.";try{m=(await r.json()).message||m}catch{}throw new Error(m)}
+  const type=r.headers.get("content-type")||"";if(!type.startsWith("image/"))throw new Error("The server returned something that is not an image.");
+  resBlob=await r.blob();const model=r.headers.get("x-pixora-model")||cfg.model||"unknown";
+  showResult(model);await saveCreation(prompt,model);
+ }catch(e){showFail(e.name==="AbortError"?"Request cancelled.":(e instanceof TypeError?"Network failure. Check your connection and retry.":e.message))}
+ finally{busy=false;$("#go").disabled=false;$("#busy").classList.add("hide")}}
+$("#go").onclick=run;$("#retry").onclick=run;
+function showResult(model){
+ if(resUrl)URL.revokeObjectURL(resUrl);resUrl=URL.createObjectURL(resBlob);
+ $("#rOrig").src=origUrl;$("#rNew").src=resUrl;$("#range").value=50;setClip(50);
+ const ext=(resBlob.type.split("/")[1]||"png").replace("jpeg","jpg");$("#dl").href=resUrl;$("#dl").download=`pixora-${Date.now()}.${ext}`;
+ $("#rmeta").textContent=`Image ready · ${kb(resBlob.size)} · ${resBlob.type} · ${model}`;
+ $("#empty").classList.add("hide");$("#result").classList.remove("hide");$("#frame").scrollIntoView({behavior:"smooth",block:"nearest"})}
+function setClip(v){$(".cmp .top").style.clipPath=`inset(0 ${100-v}% 0 0)`;$(".cmp .bar").style.left=v+"%"}
+$("#range").oninput=e=>setClip(e.target.value);
+$("#full").onclick=()=>{$("#dlgimg").src=resUrl;$("#dlg").showModal()};$("#dlgx").onclick=()=>$("#dlg").close();
+$("#again").onclick=async()=>{// use result as the new input
+ const f=new File([resBlob],`pixora-result.${(resBlob.type.split("/")[1]||"png").replace("jpeg","jpg")}`,{type:resBlob.type});
+ $("#result").classList.add("hide");$("#empty").classList.remove("hide");setImage(f)};
+$("#newp").onclick=()=>{clearImage();$("#prompt").value="";document.querySelectorAll("#opts input").forEach(i=>i.checked=false);$("#result").classList.add("hide");$("#empty").classList.remove("hide")};
+// history (IndexedDB, browser only)
+const db=new Promise((res,rej)=>{const q=indexedDB.open("pixora",1);q.onupgradeneeded=()=>q.result.createObjectStore("c",{keyPath:"id"});q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error)});
+const tx=async(m,f)=>{const d=await db;return new Promise((res,rej)=>{const t=d.transaction("c",m),s=t.objectStore("c"),q=f(s);t.oncomplete=()=>res(q&&q.result);t.onerror=()=>rej(t.error)})};
+async function saveCreation(prompt,model){try{await tx("readwrite",s=>s.put({id:String(Date.now()),date:new Date().toISOString(),prompt,model,status:"success",result:resBlob,original:LS.pixSaveOrig==="1"?orig:null}))}catch{}}
+async function renderCreations(){let all=[];try{all=await tx("readonly",s=>s.getAll())||[]}catch{}
+ all.sort((a,b)=>b.date.localeCompare(a.date));$("#empty").classList.toggle("hide",all.length>0);
+ $("#cards").innerHTML="";
+ for(const c of all){const u=URL.createObjectURL(c.result),d=document.createElement("div");d.className="card";
+  d.innerHTML=`<img alt="Creation"><p></p><p>${new Date(c.date).toLocaleString()} · ${c.status}</p><p class="m"></p><div class="row" style="margin:0"><a class="btn alt" download>Download</a><button class="btn alt u">Use as input</button><button class="btn alt x">Delete</button></div>`;
+  d.querySelector("img").src=u;d.querySelector("p").textContent=c.prompt;d.querySelector(".m").textContent=c.model;
+  const a=d.querySelector("a");a.href=u;a.download=`pixora-${c.id}.${(c.result.type.split("/")[1]||"png").replace("jpeg","jpg")}`;
+  d.querySelector("img").onclick=()=>{$("#dlgimg").src=u;$("#dlg").showModal()};
+  d.querySelector(".u").onclick=()=>{view("studio");$("#result").classList.add("hide");$("#empty").classList.remove("hide");setImage(new File([c.result],"pixora-previous.png",{type:c.result.type}))};
+  d.querySelector(".x").onclick=async()=>{await tx("readwrite",s=>s.delete(c.id));renderCreations()};
+  $("#cards").append(d)}}
+$("#wipe").onclick=async()=>{if(confirm("Delete all creations stored in this browser?")){await tx("readwrite",s=>s.clear());alert("Deleted.")}};
+// settings
+$("#saveOrig").checked=LS.pixSaveOrig==="1";$("#key").value=LS.pixKey||"";
+$("#saveSet").onclick=()=>{LS.pixSaveOrig=$("#saveOrig").checked?"1":"0";LS.pixKey=$("#key").value;$("#saved").textContent="Saved.";setTimeout(()=>$("#saved").textContent="",2000)};
+
+// PWA
+if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+let dip=null;addEventListener("beforeinstallprompt",e=>{e.preventDefault();dip=e;$("#install").classList.remove("hide")});
+$("#install").onclick=async()=>{if(!dip)return;dip.prompt();await dip.userChoice;dip=null;$("#install").classList.add("hide")};
+addEventListener("appinstalled",()=>$("#install").classList.add("hide"));
+function toast(m,ms=3500){let t=$(".toast");if(!t){t=document.createElement("div");t.className="toast";t.setAttribute("role","status");document.body.append(t)}t.textContent=m;t.classList.remove("hide");clearTimeout(t._t);if(ms)t._t=setTimeout(()=>t.classList.add("hide"),ms)}
+addEventListener("offline",()=>toast("You are offline. PIXORA needs a connection to transform images.",0));
+addEventListener("online",()=>toast("Back online."));
+</script></body></html>
