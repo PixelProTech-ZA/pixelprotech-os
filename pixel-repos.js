@@ -375,7 +375,7 @@ const REPOS=[
 },
 {
 "id": "app-html-workspace",
-"repo": "x-Note-HTML-",
+"repo": "-Note-HTML-",
 "name": "HTML Workspace",
 "cat": "Dev",
 "w": 1000,
@@ -388,7 +388,7 @@ const REPOS=[
 },
 {
 "id": "app-pixel-code",
-"repo": "x-Pixel-Code",
+"repo": "-Pixel-Code",
 "name": "Pixel Code",
 "cat": "Dev",
 "w": 960,
@@ -401,7 +401,7 @@ const REPOS=[
 },
 {
 "id": "app-pixel-diagnose",
-"repo": "x-Pixel-Diagnose",
+"repo": "-Pixel-Diagnose",
 "name": "Pixel Diagnose",
 "cat": "Field Tech",
 "w": 900,
@@ -414,7 +414,7 @@ const REPOS=[
 },
 {
 "id": "app-html-learning",
-"repo": "x-Pixel-HTML-Learning",
+"repo": "-Pixel-HTML-Learning",
 "name": "HTML Learning",
 "cat": "Learn",
 "w": 900,
